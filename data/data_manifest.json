@@ -1,0 +1,30 @@
+{
+  "generated_utc": "2026-11-23T02:49:19.475609+00:00",
+  "source_page": "https://snap.stanford.edu/data/email-Eu-core.html",
+  "dataset": "SNAP email-Eu-core",
+  "directed": true,
+  "weighted": false,
+  "keep_loops": false,
+  "raw_edge_rows": 25571,
+  "duplicate_rows_removed": 0,
+  "raw_unique_self_loops": 642,
+  "output_vertices": 1005,
+  "output_logical_edges": 24929,
+  "vertex_universe": "all department-label rows, including vertices isolated after cleaning",
+  "sources": [
+    {
+      "file": "email-Eu-core.txt.gz",
+      "url": "https://snap.stanford.edu/data/email-Eu-core.txt.gz",
+      "sha256": "4b47acdb80197b085fe63c819c357ae488131ee904ed93d1b219a68b0f9e245f"
+    },
+    {
+      "file": "email-Eu-core-department-labels.txt.gz",
+      "url": "https://snap.stanford.edu/data/email-Eu-core-department-labels.txt.gz",
+      "sha256": "e5abe5b4581a480032a63adcf2576c161785f45692642c6ebb0b1276f0f33669"
+    }
+  ],
+  "outputs": {
+    "real_vertices.csv": "2ebb8bcac428d2a37ea8c642e569c177c4da8ad3da14e6972533c498c9fc0ef6",
+    "real_edges.csv": "bd966433abcec2d2f78cfdb0136194bb6571239a02762ab2e9a8e1856b4f6c9a"
+  }
+}

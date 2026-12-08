@@ -1,0 +1,12 @@
+USE GRAPH Email_Real
+
+CREATE LOADING JOB load_email_real FOR GRAPH Email_Real {
+  DEFINE FILENAME person_file;
+  DEFINE FILENAME email_file;
+
+  LOAD person_file TO VERTEX RealPerson VALUES ($0, $1)
+    USING HEADER="true", SEPARATOR=",";
+
+  LOAD email_file TO EDGE RealEMAIL VALUES ($0, $1)
+    USING HEADER="true", SEPARATOR=",", VERTEX_MUST_EXIST="true";
+}
