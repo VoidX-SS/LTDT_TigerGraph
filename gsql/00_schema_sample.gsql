@@ -1,0 +1,12 @@
+USE GLOBAL
+CREATE GRAPH Email_Sample ()
+USE GRAPH Email_Sample
+
+CREATE SCHEMA_CHANGE JOB add_email_sample_schema FOR GRAPH Email_Sample {
+  ADD VERTEX Person (PRIMARY_ID pid STRING, department INT)
+    WITH primary_id_as_attribute="true";
+  ADD DIRECTED EDGE EMAIL (FROM Person, TO Person)
+    WITH REVERSE_EDGE="rev_EMAIL";
+}
+
+RUN SCHEMA_CHANGE JOB add_email_sample_schema
