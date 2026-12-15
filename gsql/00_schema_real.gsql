@@ -1,0 +1,12 @@
+USE GLOBAL
+CREATE GRAPH Email_Real ()
+USE GRAPH Email_Real
+
+CREATE SCHEMA_CHANGE JOB add_email_real_schema FOR GRAPH Email_Real {
+  ADD VERTEX RealPerson (PRIMARY_ID pid STRING, department INT)
+    WITH primary_id_as_attribute="true";
+  ADD DIRECTED EDGE RealEMAIL (FROM RealPerson, TO RealPerson)
+    WITH REVERSE_EDGE="Realrev_EMAIL";
+}
+
+RUN SCHEMA_CHANGE JOB add_email_real_schema
