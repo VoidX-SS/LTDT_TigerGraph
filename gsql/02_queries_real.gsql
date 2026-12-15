@@ -1,0 +1,105 @@
+USE GRAPH Email_Real
+
+// Q1a–Q3 và view: tích hợp từ mã của Ngọc Oanh trong tài liệu nhóm.
+// Q4: tích hợp từ mã GroupByAccum do Trọng Nguyễn cung cấp.
+
+CREATE OR REPLACE QUERY tg_counts() FOR GRAPH Email_Real SYNTAX v1 {
+    SumAccum<INT> @@logical_edges;
+    SetAccum<STRING> @@isolated_pids;
+    OrAccum @has_edge;               // dinh co it nhat mot canh vao hoac ra
+    all_people = {RealPerson.*};
+    temp = SELECT t
+           FROM all_people:s -(RealEMAIL:e)-> RealPerson:t
+           ACCUM @@logical_edges += 1,
+                 s.@has_edge += TRUE,
+                 t.@has_edge += TRUE;
+    iso = SELECT s
+          FROM all_people:s
+          WHERE s.@has_edge == FALSE
+          POST-ACCUM @@isolated_pids += s.pid;
+    PRINT all_people.size() AS vertices,
+          @@logical_edges AS logical_edges,
+          iso.size() AS isolated_vertices,
+          @@isolated_pids AS isolated_pids;
+}
+
+CREATE OR REPLACE QUERY SELECT_FROM_WHERE(INT dept_code) FOR GRAPH Email_Real SYNTAX v1 {
+    Result = SELECT p
+             FROM RealPerson:p
+             WHERE p.department == dept_code;
+    PRINT Result.size() AS so_nguoi;
+    PRINT Result;
+}
+
+CREATE OR REPLACE QUERY tg_degree(INT top_k = 10) FOR GRAPH Email_Real SYNTAX v1 {
+    SumAccum<INT> @out_degree;
+    SumAccum<INT> @in_degree;
+    all_people = {RealPerson.*};
+    temp = SELECT t
+           FROM all_people:s -(RealEMAIL:e)-> RealPerson:t
+           ACCUM s.@out_degree += 1,
+                 t.@in_degree  += 1;
+    top = SELECT s
+          FROM all_people:s
+          ORDER BY s.@out_degree DESC, s.pid ASC
+          LIMIT top_k;
+    PRINT top[top.pid, top.department, top.@out_degree, top.@in_degree];
+}
+
+CREATE OR REPLACE QUERY tg_bfs_dist(VERTEX<RealPerson> source, INT max_hops = 3) FOR GRAPH Email_Real SYNTAX v1 {
+    OrAccum @visited;
+    SumAccum<INT> @@step;
+    MapAccum<STRING, INT> @@distances;
+    Frontier = {source};
+    Frontier = SELECT s
+               FROM Frontier:s
+               POST-ACCUM s.@visited += TRUE,
+                          @@distances += (s.pid -> 0);
+    WHILE Frontier.size() > 0 AND @@step < max_hops DO
+        @@step += 1;
+        Frontier = SELECT t
+                   FROM Frontier:s -(RealEMAIL:e)-> RealPerson:t
+                   WHERE t.@visited == FALSE
+                   POST-ACCUM t.@visited += TRUE,
+                              @@distances += (t.pid -> @@step);
+    END;
+    PRINT @@distances AS distances;
+    // So dinh tim thay (ke ca dinh nguon): dung de doi chieu nhanh, khoi dem tay
+    PRINT @@distances.size() AS so_dinh;
+}
+
+CREATE OR REPLACE QUERY tg_department_flows() FOR GRAPH Email_Real SYNTAX v1 {
+   // Bộ tích lũy luồng cạnh theo cặp (Phòng ban gửi, Phòng ban nhận)
+   GroupByAccum<INT src_dept, INT dst_dept, SumAccum<INT> edge_count> @@dept_flow;
+
+   // Bộ tích lũy tổng bậc ra và bậc vào theo từng phòng ban
+   MapAccum<INT, SumAccum<INT>> @@dept_out_degree;
+   MapAccum<INT, SumAccum<INT>> @@dept_in_degree;
+
+   // Biến đếm số cạnh nội bộ và cạnh liên phòng ban
+   SumAccum<INT> @@intra_dept_edges = 0;
+   SumAccum<INT> @@inter_dept_edges = 0;
+
+   // Bước 1: Khởi tạo tập đỉnh nguồn gồm toàn bộ nhân sự trên đồ thị
+   AllPeople = {RealPerson.*};
+
+   // Bước 2: Duyệt cạnh có hướng RealEMAIL từ s sang t và tích lũy ở pha ACCUM
+   Res = SELECT t
+       FROM AllPeople:s -(RealEMAIL:e)-> RealPerson:t
+       ACCUM
+         @@dept_flow += (s.department, t.department -> 1),
+         @@dept_out_degree += (s.department -> 1),
+         @@dept_in_degree += (t.department -> 1),
+         CASE WHEN s.department == t.department THEN
+           @@intra_dept_edges += 1
+         ELSE
+           @@inter_dept_edges += 1
+         END;
+
+   // Bước 3: Xuất kết quả thống kê và ma trận luồng dưới dạng JSON
+   PRINT @@intra_dept_edges AS intra_dept_edges,
+       @@inter_dept_edges AS inter_dept_edges,
+       @@dept_out_degree AS dept_out_degree,
+       @@dept_in_degree AS dept_in_degree,
+       @@dept_flow AS dept_flow_matrix;
+ }

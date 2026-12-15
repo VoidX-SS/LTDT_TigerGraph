@@ -1,0 +1,2 @@
+USE GRAPH Email_Real
+INSTALL QUERY tg_counts, SELECT_FROM_WHERE, tg_degree, tg_bfs_dist, tg_department_flows

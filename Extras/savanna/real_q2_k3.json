@@ -1,0 +1,45 @@
+{
+  "version": {
+    "edition": "enterprise",
+    "api": "v2",
+    "schema": 7
+  },
+  "error": false,
+  "message": "",
+  "results": [
+    {
+      "top": [
+        {
+          "v_id": "160",
+          "v_type": "Person",
+          "attributes": {
+            "top.pid": "160",
+            "top.department": 36,
+            "top.@out_degree": 333,
+            "top.@in_degree": 211
+          }
+        },
+        {
+          "v_id": "82",
+          "v_type": "Person",
+          "attributes": {
+            "top.pid": "82",
+            "top.department": 36,
+            "top.@out_degree": 226,
+            "top.@in_degree": 120
+          }
+        },
+        {
+          "v_id": "121",
+          "v_type": "Person",
+          "attributes": {
+            "top.pid": "121",
+            "top.department": 36,
+            "top.@out_degree": 221,
+            "top.@in_degree": 156
+          }
+        }
+      ]
+    }
+  ]
+}

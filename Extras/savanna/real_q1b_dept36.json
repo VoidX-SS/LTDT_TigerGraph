@@ -1,0 +1,194 @@
+{
+  "version": {
+    "edition": "enterprise",
+    "api": "v2",
+    "schema": 7
+  },
+  "error": false,
+  "message": "",
+  "results": [
+    {
+      "so_nguoi": 22
+    },
+    {
+      "danh_sach": [
+        {
+          "v_id": "166",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "166",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "121",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "121",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "49",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "49",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "107",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "107",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "594",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "594",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "83",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "83",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "373",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "373",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "752",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "752",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "62",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "62",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "86",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "86",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "494",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "494",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "932",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "932",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "693",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "693",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "82",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "82",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "282",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "282",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "160",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "160",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "366",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "366",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "601",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "601",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "283",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "283",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "950",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "950",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "372",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "372",
+            "department": 36
+          }
+        },
+        {
+          "v_id": "142",
+          "v_type": "Person",
+          "attributes": {
+            "pid": "142",
+            "department": 36
+          }
+        }
+      ]
+    }
+  ]
+}

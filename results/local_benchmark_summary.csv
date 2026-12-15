@@ -1,0 +1,10 @@
+dataset,engine,source,hops,runs,result_vertices,median_ms,min_ms,max_ms
+real,python,0,1,20,41,0.0256,0.0138,0.0451
+real,sqlite_indexed,0,1,20,41,0.0562,0.0446,0.0937
+real,sqlite_scan,0,1,20,41,0.876,0.7897,1.0037
+real,python,0,2,20,595,0.62875,0.5724,0.6984
+real,sqlite_indexed,0,2,20,595,1.15075,1.0284,1.2885
+real,sqlite_scan,0,2,20,595,33.68955,31.881,35.2457
+real,python,0,3,20,948,5.8536,5.4366,6.053
+real,sqlite_indexed,0,3,20,948,7.2578,6.6967,7.4934
+real,sqlite_scan,0,3,20,948,507.7217,493.8078,521.5247

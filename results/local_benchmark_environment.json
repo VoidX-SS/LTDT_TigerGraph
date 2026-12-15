@@ -1,0 +1,124 @@
+{
+  "timestamp_utc": "2026-12-15T10:17:17.969031+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "python": "3.12.10",
+  "sqlite": "3.49.1",
+  "dataset": "real",
+  "source": "0",
+  "hops": [
+    1,
+    2,
+    3
+  ],
+  "warmup": 3,
+  "repeats": 20,
+  "seed": 20261215,
+  "data_sha256": {
+    "real_vertices.csv": "2ebb8bcac428d2a37ea8c642e569c177c4da8ad3da14e6972533c498c9fc0ef6",
+    "real_edges.csv": "bd966433abcec2d2f78cfdb0136194bb6571239a02762ab2e9a8e1856b4f6c9a"
+  },
+  "query_plans": {
+    "sqlite_indexed": [
+      [
+        2,
+        0,
+        0,
+        "CO-ROUTINE walk"
+      ],
+      [
+        6,
+        2,
+        0,
+        "SETUP"
+      ],
+      [
+        7,
+        6,
+        0,
+        "SCAN CONSTANT ROW"
+      ],
+      [
+        22,
+        2,
+        0,
+        "RECURSIVE STEP"
+      ],
+      [
+        24,
+        22,
+        216,
+        "SCAN w"
+      ],
+      [
+        27,
+        22,
+        56,
+        "SEARCH e USING COVERING INDEX idx_src_dst (src=?)"
+      ],
+      [
+        48,
+        0,
+        248,
+        "SCAN walk"
+      ],
+      [
+        51,
+        0,
+        0,
+        "USE TEMP B-TREE FOR GROUP BY"
+      ]
+    ],
+    "sqlite_scan": [
+      [
+        2,
+        0,
+        0,
+        "CO-ROUTINE walk"
+      ],
+      [
+        6,
+        2,
+        0,
+        "SETUP"
+      ],
+      [
+        7,
+        6,
+        0,
+        "SCAN CONSTANT ROW"
+      ],
+      [
+        22,
+        2,
+        0,
+        "RECURSIVE STEP"
+      ],
+      [
+        24,
+        22,
+        216,
+        "SCAN w"
+      ],
+      [
+        27,
+        22,
+        216,
+        "SCAN e"
+      ],
+      [
+        48,
+        0,
+        336,
+        "SCAN walk"
+      ],
+      [
+        51,
+        0,
+        0,
+        "USE TEMP B-TREE FOR GROUP BY"
+      ]
+    ]
+  },
+  "measurement_scope": "Local wall time, preloaded data, including result materialization."
+}

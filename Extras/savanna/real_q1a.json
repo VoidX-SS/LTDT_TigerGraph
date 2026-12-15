@@ -1,0 +1,15 @@
+{
+  "version": {
+    "edition": "enterprise",
+    "api": "v2",
+    "schema": 7
+  },
+  "error": false,
+  "message": "",
+  "results": [
+    {
+      "vertices": 1005,
+      "logical_edges": 24929
+    }
+  ]
+}
