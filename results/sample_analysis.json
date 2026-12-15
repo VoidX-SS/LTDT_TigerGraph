@@ -1,0 +1,131 @@
+{
+  "vertices": 8,
+  "logical_edges": 9,
+  "self_loops": 0,
+  "departments": 4,
+  "isolated_vertices": [
+    "7"
+  ],
+  "sum_out_degree": 9,
+  "sum_in_degree": 9,
+  "density_without_loops": 0.16071428571428573,
+  "reciprocity_arc_fraction": 0.2222222222222222,
+  "wcc_count": 2,
+  "largest_wcc_size": 7,
+  "scc_count": 5,
+  "largest_scc_size": 3,
+  "wcc_sizes": [
+    7,
+    1
+  ],
+  "scc_sizes": [
+    3,
+    2,
+    1,
+    1,
+    1
+  ],
+  "top_out_degree": [
+    {
+      "pid": "0",
+      "out_degree": 2,
+      "in_degree": 0,
+      "department": 0
+    },
+    {
+      "pid": "5",
+      "out_degree": 2,
+      "in_degree": 1,
+      "department": 2
+    },
+    {
+      "pid": "1",
+      "out_degree": 1,
+      "in_degree": 2,
+      "department": 0
+    },
+    {
+      "pid": "2",
+      "out_degree": 1,
+      "in_degree": 1,
+      "department": 1
+    },
+    {
+      "pid": "3",
+      "out_degree": 1,
+      "in_degree": 2,
+      "department": 1
+    },
+    {
+      "pid": "4",
+      "out_degree": 1,
+      "in_degree": 2,
+      "department": 2
+    },
+    {
+      "pid": "6",
+      "out_degree": 1,
+      "in_degree": 1,
+      "department": 2
+    },
+    {
+      "pid": "7",
+      "out_degree": 0,
+      "in_degree": 0,
+      "department": 3
+    }
+  ],
+  "department_flows": [
+    {
+      "source_department": 0,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 0,
+      "target_department": 1,
+      "contacts": 2
+    },
+    {
+      "source_department": 1,
+      "target_department": 1,
+      "contacts": 1
+    },
+    {
+      "source_department": 1,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 2,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 2,
+      "target_department": 2,
+      "contacts": 3
+    }
+  ],
+  "note": "Edge = existence of at least one email, not email frequency. Reverse storage edges are excluded.",
+  "execution_engine": "Python standard library reference",
+  "query": {
+    "source": "0",
+    "max_hops": 3,
+    "result_vertices": 5,
+    "distances": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 3
+    },
+    "target": "4",
+    "path_within_limit": [
+      "0",
+      "1",
+      "3",
+      "4"
+    ]
+  }
+}

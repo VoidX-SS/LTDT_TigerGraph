@@ -1,0 +1,7494 @@
+{
+  "vertices": 1005,
+  "logical_edges": 24929,
+  "self_loops": 0,
+  "departments": 42,
+  "isolated_vertices": [
+    "580",
+    "633",
+    "648",
+    "653",
+    "658",
+    "660",
+    "670",
+    "675",
+    "684",
+    "691",
+    "703",
+    "711",
+    "731",
+    "732",
+    "744",
+    "746",
+    "772",
+    "798",
+    "808"
+  ],
+  "sum_out_degree": 24929,
+  "sum_in_degree": 24929,
+  "density_without_loops": 0.024706150522288955,
+  "reciprocity_arc_fraction": 0.7112198644149385,
+  "wcc_count": 20,
+  "largest_wcc_size": 986,
+  "scc_count": 203,
+  "largest_scc_size": 803,
+  "wcc_sizes": [
+    986,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "scc_sizes": [
+    803,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "top_out_degree": [
+    {
+      "pid": "160",
+      "out_degree": 333,
+      "in_degree": 211,
+      "department": 36
+    },
+    {
+      "pid": "82",
+      "out_degree": 226,
+      "in_degree": 120,
+      "department": 36
+    },
+    {
+      "pid": "121",
+      "out_degree": 221,
+      "in_degree": 156,
+      "department": 36
+    },
+    {
+      "pid": "107",
+      "out_degree": 203,
+      "in_degree": 168,
+      "department": 36
+    },
+    {
+      "pid": "86",
+      "out_degree": 201,
+      "in_degree": 153,
+      "department": 36
+    },
+    {
+      "pid": "62",
+      "out_degree": 189,
+      "in_degree": 178,
+      "department": 36
+    },
+    {
+      "pid": "13",
+      "out_degree": 171,
+      "in_degree": 60,
+      "department": 26
+    },
+    {
+      "pid": "249",
+      "out_degree": 159,
+      "in_degree": 111,
+      "department": 14
+    },
+    {
+      "pid": "183",
+      "out_degree": 158,
+      "in_degree": 142,
+      "department": 4
+    },
+    {
+      "pid": "434",
+      "out_degree": 156,
+      "in_degree": 150,
+      "department": 34
+    }
+  ],
+  "department_flows": [
+    {
+      "source_department": 0,
+      "target_department": 0,
+      "contacts": 426
+    },
+    {
+      "source_department": 0,
+      "target_department": 1,
+      "contacts": 35
+    },
+    {
+      "source_department": 0,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 0,
+      "target_department": 3,
+      "contacts": 8
+    },
+    {
+      "source_department": 0,
+      "target_department": 4,
+      "contacts": 123
+    },
+    {
+      "source_department": 0,
+      "target_department": 5,
+      "contacts": 26
+    },
+    {
+      "source_department": 0,
+      "target_department": 6,
+      "contacts": 5
+    },
+    {
+      "source_department": 0,
+      "target_department": 7,
+      "contacts": 109
+    },
+    {
+      "source_department": 0,
+      "target_department": 8,
+      "contacts": 1
+    },
+    {
+      "source_department": 0,
+      "target_department": 9,
+      "contacts": 3
+    },
+    {
+      "source_department": 0,
+      "target_department": 11,
+      "contacts": 3
+    },
+    {
+      "source_department": 0,
+      "target_department": 13,
+      "contacts": 4
+    },
+    {
+      "source_department": 0,
+      "target_department": 14,
+      "contacts": 14
+    },
+    {
+      "source_department": 0,
+      "target_department": 15,
+      "contacts": 2
+    },
+    {
+      "source_department": 0,
+      "target_department": 16,
+      "contacts": 3
+    },
+    {
+      "source_department": 0,
+      "target_department": 17,
+      "contacts": 1
+    },
+    {
+      "source_department": 0,
+      "target_department": 19,
+      "contacts": 1
+    },
+    {
+      "source_department": 0,
+      "target_department": 20,
+      "contacts": 2
+    },
+    {
+      "source_department": 0,
+      "target_department": 21,
+      "contacts": 1
+    },
+    {
+      "source_department": 0,
+      "target_department": 22,
+      "contacts": 2
+    },
+    {
+      "source_department": 0,
+      "target_department": 23,
+      "contacts": 6
+    },
+    {
+      "source_department": 0,
+      "target_department": 25,
+      "contacts": 21
+    },
+    {
+      "source_department": 0,
+      "target_department": 26,
+      "contacts": 15
+    },
+    {
+      "source_department": 0,
+      "target_department": 28,
+      "contacts": 1
+    },
+    {
+      "source_department": 0,
+      "target_department": 32,
+      "contacts": 2
+    },
+    {
+      "source_department": 0,
+      "target_department": 34,
+      "contacts": 12
+    },
+    {
+      "source_department": 0,
+      "target_department": 35,
+      "contacts": 8
+    },
+    {
+      "source_department": 0,
+      "target_department": 36,
+      "contacts": 37
+    },
+    {
+      "source_department": 0,
+      "target_department": 37,
+      "contacts": 5
+    },
+    {
+      "source_department": 0,
+      "target_department": 38,
+      "contacts": 3
+    },
+    {
+      "source_department": 1,
+      "target_department": 0,
+      "contacts": 19
+    },
+    {
+      "source_department": 1,
+      "target_department": 1,
+      "contacts": 502
+    },
+    {
+      "source_department": 1,
+      "target_department": 2,
+      "contacts": 9
+    },
+    {
+      "source_department": 1,
+      "target_department": 3,
+      "contacts": 8
+    },
+    {
+      "source_department": 1,
+      "target_department": 4,
+      "contacts": 52
+    },
+    {
+      "source_department": 1,
+      "target_department": 5,
+      "contacts": 11
+    },
+    {
+      "source_department": 1,
+      "target_department": 6,
+      "contacts": 11
+    },
+    {
+      "source_department": 1,
+      "target_department": 7,
+      "contacts": 41
+    },
+    {
+      "source_department": 1,
+      "target_department": 8,
+      "contacts": 2
+    },
+    {
+      "source_department": 1,
+      "target_department": 9,
+      "contacts": 21
+    },
+    {
+      "source_department": 1,
+      "target_department": 10,
+      "contacts": 18
+    },
+    {
+      "source_department": 1,
+      "target_department": 11,
+      "contacts": 5
+    },
+    {
+      "source_department": 1,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 1,
+      "target_department": 13,
+      "contacts": 17
+    },
+    {
+      "source_department": 1,
+      "target_department": 14,
+      "contacts": 30
+    },
+    {
+      "source_department": 1,
+      "target_department": 15,
+      "contacts": 44
+    },
+    {
+      "source_department": 1,
+      "target_department": 16,
+      "contacts": 4
+    },
+    {
+      "source_department": 1,
+      "target_department": 17,
+      "contacts": 3
+    },
+    {
+      "source_department": 1,
+      "target_department": 19,
+      "contacts": 3
+    },
+    {
+      "source_department": 1,
+      "target_department": 20,
+      "contacts": 2
+    },
+    {
+      "source_department": 1,
+      "target_department": 21,
+      "contacts": 11
+    },
+    {
+      "source_department": 1,
+      "target_department": 22,
+      "contacts": 1
+    },
+    {
+      "source_department": 1,
+      "target_department": 23,
+      "contacts": 7
+    },
+    {
+      "source_department": 1,
+      "target_department": 24,
+      "contacts": 3
+    },
+    {
+      "source_department": 1,
+      "target_department": 25,
+      "contacts": 18
+    },
+    {
+      "source_department": 1,
+      "target_department": 26,
+      "contacts": 17
+    },
+    {
+      "source_department": 1,
+      "target_department": 27,
+      "contacts": 1
+    },
+    {
+      "source_department": 1,
+      "target_department": 28,
+      "contacts": 4
+    },
+    {
+      "source_department": 1,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 1,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 1,
+      "target_department": 31,
+      "contacts": 14
+    },
+    {
+      "source_department": 1,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 1,
+      "target_department": 34,
+      "contacts": 37
+    },
+    {
+      "source_department": 1,
+      "target_department": 35,
+      "contacts": 23
+    },
+    {
+      "source_department": 1,
+      "target_department": 36,
+      "contacts": 109
+    },
+    {
+      "source_department": 1,
+      "target_department": 37,
+      "contacts": 12
+    },
+    {
+      "source_department": 1,
+      "target_department": 38,
+      "contacts": 16
+    },
+    {
+      "source_department": 1,
+      "target_department": 39,
+      "contacts": 24
+    },
+    {
+      "source_department": 1,
+      "target_department": 40,
+      "contacts": 2
+    },
+    {
+      "source_department": 1,
+      "target_department": 41,
+      "contacts": 4
+    },
+    {
+      "source_department": 2,
+      "target_department": 0,
+      "contacts": 2
+    },
+    {
+      "source_department": 2,
+      "target_department": 1,
+      "contacts": 8
+    },
+    {
+      "source_department": 2,
+      "target_department": 2,
+      "contacts": 43
+    },
+    {
+      "source_department": 2,
+      "target_department": 3,
+      "contacts": 11
+    },
+    {
+      "source_department": 2,
+      "target_department": 4,
+      "contacts": 19
+    },
+    {
+      "source_department": 2,
+      "target_department": 5,
+      "contacts": 4
+    },
+    {
+      "source_department": 2,
+      "target_department": 8,
+      "contacts": 3
+    },
+    {
+      "source_department": 2,
+      "target_department": 9,
+      "contacts": 11
+    },
+    {
+      "source_department": 2,
+      "target_department": 10,
+      "contacts": 7
+    },
+    {
+      "source_department": 2,
+      "target_department": 11,
+      "contacts": 2
+    },
+    {
+      "source_department": 2,
+      "target_department": 13,
+      "contacts": 6
+    },
+    {
+      "source_department": 2,
+      "target_department": 14,
+      "contacts": 3
+    },
+    {
+      "source_department": 2,
+      "target_department": 15,
+      "contacts": 1
+    },
+    {
+      "source_department": 2,
+      "target_department": 16,
+      "contacts": 1
+    },
+    {
+      "source_department": 2,
+      "target_department": 17,
+      "contacts": 2
+    },
+    {
+      "source_department": 2,
+      "target_department": 20,
+      "contacts": 1
+    },
+    {
+      "source_department": 2,
+      "target_department": 22,
+      "contacts": 2
+    },
+    {
+      "source_department": 2,
+      "target_department": 25,
+      "contacts": 4
+    },
+    {
+      "source_department": 2,
+      "target_department": 26,
+      "contacts": 1
+    },
+    {
+      "source_department": 2,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 2,
+      "target_department": 34,
+      "contacts": 4
+    },
+    {
+      "source_department": 2,
+      "target_department": 35,
+      "contacts": 3
+    },
+    {
+      "source_department": 2,
+      "target_department": 36,
+      "contacts": 18
+    },
+    {
+      "source_department": 2,
+      "target_department": 37,
+      "contacts": 4
+    },
+    {
+      "source_department": 2,
+      "target_department": 38,
+      "contacts": 3
+    },
+    {
+      "source_department": 2,
+      "target_department": 39,
+      "contacts": 1
+    },
+    {
+      "source_department": 3,
+      "target_department": 0,
+      "contacts": 9
+    },
+    {
+      "source_department": 3,
+      "target_department": 1,
+      "contacts": 10
+    },
+    {
+      "source_department": 3,
+      "target_department": 2,
+      "contacts": 10
+    },
+    {
+      "source_department": 3,
+      "target_department": 3,
+      "contacts": 46
+    },
+    {
+      "source_department": 3,
+      "target_department": 4,
+      "contacts": 28
+    },
+    {
+      "source_department": 3,
+      "target_department": 5,
+      "contacts": 15
+    },
+    {
+      "source_department": 3,
+      "target_department": 6,
+      "contacts": 3
+    },
+    {
+      "source_department": 3,
+      "target_department": 7,
+      "contacts": 5
+    },
+    {
+      "source_department": 3,
+      "target_department": 9,
+      "contacts": 1
+    },
+    {
+      "source_department": 3,
+      "target_department": 10,
+      "contacts": 6
+    },
+    {
+      "source_department": 3,
+      "target_department": 11,
+      "contacts": 1
+    },
+    {
+      "source_department": 3,
+      "target_department": 13,
+      "contacts": 12
+    },
+    {
+      "source_department": 3,
+      "target_department": 14,
+      "contacts": 1
+    },
+    {
+      "source_department": 3,
+      "target_department": 15,
+      "contacts": 1
+    },
+    {
+      "source_department": 3,
+      "target_department": 16,
+      "contacts": 1
+    },
+    {
+      "source_department": 3,
+      "target_department": 17,
+      "contacts": 1
+    },
+    {
+      "source_department": 3,
+      "target_department": 25,
+      "contacts": 2
+    },
+    {
+      "source_department": 3,
+      "target_department": 26,
+      "contacts": 7
+    },
+    {
+      "source_department": 3,
+      "target_department": 34,
+      "contacts": 6
+    },
+    {
+      "source_department": 3,
+      "target_department": 35,
+      "contacts": 4
+    },
+    {
+      "source_department": 3,
+      "target_department": 36,
+      "contacts": 21
+    },
+    {
+      "source_department": 3,
+      "target_department": 37,
+      "contacts": 2
+    },
+    {
+      "source_department": 3,
+      "target_department": 38,
+      "contacts": 1
+    },
+    {
+      "source_department": 4,
+      "target_department": 0,
+      "contacts": 150
+    },
+    {
+      "source_department": 4,
+      "target_department": 1,
+      "contacts": 77
+    },
+    {
+      "source_department": 4,
+      "target_department": 2,
+      "contacts": 15
+    },
+    {
+      "source_department": 4,
+      "target_department": 3,
+      "contacts": 35
+    },
+    {
+      "source_department": 4,
+      "target_department": 4,
+      "contacts": 1167
+    },
+    {
+      "source_department": 4,
+      "target_department": 5,
+      "contacts": 170
+    },
+    {
+      "source_department": 4,
+      "target_department": 6,
+      "contacts": 16
+    },
+    {
+      "source_department": 4,
+      "target_department": 7,
+      "contacts": 83
+    },
+    {
+      "source_department": 4,
+      "target_department": 8,
+      "contacts": 43
+    },
+    {
+      "source_department": 4,
+      "target_department": 9,
+      "contacts": 20
+    },
+    {
+      "source_department": 4,
+      "target_department": 10,
+      "contacts": 83
+    },
+    {
+      "source_department": 4,
+      "target_department": 11,
+      "contacts": 45
+    },
+    {
+      "source_department": 4,
+      "target_department": 12,
+      "contacts": 3
+    },
+    {
+      "source_department": 4,
+      "target_department": 13,
+      "contacts": 79
+    },
+    {
+      "source_department": 4,
+      "target_department": 14,
+      "contacts": 95
+    },
+    {
+      "source_department": 4,
+      "target_department": 15,
+      "contacts": 39
+    },
+    {
+      "source_department": 4,
+      "target_department": 16,
+      "contacts": 11
+    },
+    {
+      "source_department": 4,
+      "target_department": 17,
+      "contacts": 9
+    },
+    {
+      "source_department": 4,
+      "target_department": 19,
+      "contacts": 16
+    },
+    {
+      "source_department": 4,
+      "target_department": 20,
+      "contacts": 11
+    },
+    {
+      "source_department": 4,
+      "target_department": 21,
+      "contacts": 17
+    },
+    {
+      "source_department": 4,
+      "target_department": 22,
+      "contacts": 16
+    },
+    {
+      "source_department": 4,
+      "target_department": 23,
+      "contacts": 10
+    },
+    {
+      "source_department": 4,
+      "target_department": 25,
+      "contacts": 49
+    },
+    {
+      "source_department": 4,
+      "target_department": 26,
+      "contacts": 20
+    },
+    {
+      "source_department": 4,
+      "target_department": 27,
+      "contacts": 4
+    },
+    {
+      "source_department": 4,
+      "target_department": 28,
+      "contacts": 4
+    },
+    {
+      "source_department": 4,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 4,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 4,
+      "target_department": 31,
+      "contacts": 1
+    },
+    {
+      "source_department": 4,
+      "target_department": 32,
+      "contacts": 2
+    },
+    {
+      "source_department": 4,
+      "target_department": 33,
+      "contacts": 3
+    },
+    {
+      "source_department": 4,
+      "target_department": 34,
+      "contacts": 68
+    },
+    {
+      "source_department": 4,
+      "target_department": 35,
+      "contacts": 30
+    },
+    {
+      "source_department": 4,
+      "target_department": 36,
+      "contacts": 155
+    },
+    {
+      "source_department": 4,
+      "target_department": 37,
+      "contacts": 13
+    },
+    {
+      "source_department": 4,
+      "target_department": 38,
+      "contacts": 16
+    },
+    {
+      "source_department": 4,
+      "target_department": 39,
+      "contacts": 2
+    },
+    {
+      "source_department": 4,
+      "target_department": 40,
+      "contacts": 5
+    },
+    {
+      "source_department": 5,
+      "target_department": 0,
+      "contacts": 22
+    },
+    {
+      "source_department": 5,
+      "target_department": 1,
+      "contacts": 15
+    },
+    {
+      "source_department": 5,
+      "target_department": 2,
+      "contacts": 5
+    },
+    {
+      "source_department": 5,
+      "target_department": 3,
+      "contacts": 20
+    },
+    {
+      "source_department": 5,
+      "target_department": 4,
+      "contacts": 151
+    },
+    {
+      "source_department": 5,
+      "target_department": 5,
+      "contacts": 147
+    },
+    {
+      "source_department": 5,
+      "target_department": 6,
+      "contacts": 1
+    },
+    {
+      "source_department": 5,
+      "target_department": 7,
+      "contacts": 15
+    },
+    {
+      "source_department": 5,
+      "target_department": 8,
+      "contacts": 6
+    },
+    {
+      "source_department": 5,
+      "target_department": 9,
+      "contacts": 3
+    },
+    {
+      "source_department": 5,
+      "target_department": 10,
+      "contacts": 14
+    },
+    {
+      "source_department": 5,
+      "target_department": 11,
+      "contacts": 19
+    },
+    {
+      "source_department": 5,
+      "target_department": 13,
+      "contacts": 17
+    },
+    {
+      "source_department": 5,
+      "target_department": 14,
+      "contacts": 19
+    },
+    {
+      "source_department": 5,
+      "target_department": 15,
+      "contacts": 3
+    },
+    {
+      "source_department": 5,
+      "target_department": 16,
+      "contacts": 7
+    },
+    {
+      "source_department": 5,
+      "target_department": 17,
+      "contacts": 3
+    },
+    {
+      "source_department": 5,
+      "target_department": 19,
+      "contacts": 4
+    },
+    {
+      "source_department": 5,
+      "target_department": 21,
+      "contacts": 4
+    },
+    {
+      "source_department": 5,
+      "target_department": 22,
+      "contacts": 1
+    },
+    {
+      "source_department": 5,
+      "target_department": 25,
+      "contacts": 10
+    },
+    {
+      "source_department": 5,
+      "target_department": 26,
+      "contacts": 8
+    },
+    {
+      "source_department": 5,
+      "target_department": 27,
+      "contacts": 1
+    },
+    {
+      "source_department": 5,
+      "target_department": 34,
+      "contacts": 21
+    },
+    {
+      "source_department": 5,
+      "target_department": 35,
+      "contacts": 9
+    },
+    {
+      "source_department": 5,
+      "target_department": 36,
+      "contacts": 38
+    },
+    {
+      "source_department": 5,
+      "target_department": 37,
+      "contacts": 4
+    },
+    {
+      "source_department": 5,
+      "target_department": 38,
+      "contacts": 3
+    },
+    {
+      "source_department": 6,
+      "target_department": 0,
+      "contacts": 11
+    },
+    {
+      "source_department": 6,
+      "target_department": 1,
+      "contacts": 27
+    },
+    {
+      "source_department": 6,
+      "target_department": 2,
+      "contacts": 2
+    },
+    {
+      "source_department": 6,
+      "target_department": 3,
+      "contacts": 5
+    },
+    {
+      "source_department": 6,
+      "target_department": 4,
+      "contacts": 27
+    },
+    {
+      "source_department": 6,
+      "target_department": 5,
+      "contacts": 2
+    },
+    {
+      "source_department": 6,
+      "target_department": 6,
+      "contacts": 21
+    },
+    {
+      "source_department": 6,
+      "target_department": 7,
+      "contacts": 20
+    },
+    {
+      "source_department": 6,
+      "target_department": 8,
+      "contacts": 5
+    },
+    {
+      "source_department": 6,
+      "target_department": 9,
+      "contacts": 12
+    },
+    {
+      "source_department": 6,
+      "target_department": 10,
+      "contacts": 7
+    },
+    {
+      "source_department": 6,
+      "target_department": 11,
+      "contacts": 3
+    },
+    {
+      "source_department": 6,
+      "target_department": 13,
+      "contacts": 12
+    },
+    {
+      "source_department": 6,
+      "target_department": 14,
+      "contacts": 7
+    },
+    {
+      "source_department": 6,
+      "target_department": 15,
+      "contacts": 8
+    },
+    {
+      "source_department": 6,
+      "target_department": 16,
+      "contacts": 4
+    },
+    {
+      "source_department": 6,
+      "target_department": 17,
+      "contacts": 2
+    },
+    {
+      "source_department": 6,
+      "target_department": 19,
+      "contacts": 5
+    },
+    {
+      "source_department": 6,
+      "target_department": 20,
+      "contacts": 7
+    },
+    {
+      "source_department": 6,
+      "target_department": 21,
+      "contacts": 8
+    },
+    {
+      "source_department": 6,
+      "target_department": 22,
+      "contacts": 2
+    },
+    {
+      "source_department": 6,
+      "target_department": 23,
+      "contacts": 5
+    },
+    {
+      "source_department": 6,
+      "target_department": 24,
+      "contacts": 4
+    },
+    {
+      "source_department": 6,
+      "target_department": 25,
+      "contacts": 2
+    },
+    {
+      "source_department": 6,
+      "target_department": 26,
+      "contacts": 9
+    },
+    {
+      "source_department": 6,
+      "target_department": 28,
+      "contacts": 1
+    },
+    {
+      "source_department": 6,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 6,
+      "target_department": 34,
+      "contacts": 23
+    },
+    {
+      "source_department": 6,
+      "target_department": 35,
+      "contacts": 7
+    },
+    {
+      "source_department": 6,
+      "target_department": 36,
+      "contacts": 31
+    },
+    {
+      "source_department": 6,
+      "target_department": 37,
+      "contacts": 4
+    },
+    {
+      "source_department": 6,
+      "target_department": 38,
+      "contacts": 10
+    },
+    {
+      "source_department": 7,
+      "target_department": 0,
+      "contacts": 111
+    },
+    {
+      "source_department": 7,
+      "target_department": 1,
+      "contacts": 62
+    },
+    {
+      "source_department": 7,
+      "target_department": 2,
+      "contacts": 2
+    },
+    {
+      "source_department": 7,
+      "target_department": 3,
+      "contacts": 5
+    },
+    {
+      "source_department": 7,
+      "target_department": 4,
+      "contacts": 93
+    },
+    {
+      "source_department": 7,
+      "target_department": 5,
+      "contacts": 16
+    },
+    {
+      "source_department": 7,
+      "target_department": 6,
+      "contacts": 18
+    },
+    {
+      "source_department": 7,
+      "target_department": 7,
+      "contacts": 679
+    },
+    {
+      "source_department": 7,
+      "target_department": 8,
+      "contacts": 2
+    },
+    {
+      "source_department": 7,
+      "target_department": 9,
+      "contacts": 1
+    },
+    {
+      "source_department": 7,
+      "target_department": 10,
+      "contacts": 4
+    },
+    {
+      "source_department": 7,
+      "target_department": 11,
+      "contacts": 2
+    },
+    {
+      "source_department": 7,
+      "target_department": 13,
+      "contacts": 3
+    },
+    {
+      "source_department": 7,
+      "target_department": 14,
+      "contacts": 18
+    },
+    {
+      "source_department": 7,
+      "target_department": 15,
+      "contacts": 6
+    },
+    {
+      "source_department": 7,
+      "target_department": 16,
+      "contacts": 2
+    },
+    {
+      "source_department": 7,
+      "target_department": 17,
+      "contacts": 5
+    },
+    {
+      "source_department": 7,
+      "target_department": 19,
+      "contacts": 1
+    },
+    {
+      "source_department": 7,
+      "target_department": 21,
+      "contacts": 2
+    },
+    {
+      "source_department": 7,
+      "target_department": 22,
+      "contacts": 1
+    },
+    {
+      "source_department": 7,
+      "target_department": 23,
+      "contacts": 7
+    },
+    {
+      "source_department": 7,
+      "target_department": 24,
+      "contacts": 2
+    },
+    {
+      "source_department": 7,
+      "target_department": 25,
+      "contacts": 13
+    },
+    {
+      "source_department": 7,
+      "target_department": 26,
+      "contacts": 7
+    },
+    {
+      "source_department": 7,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 7,
+      "target_department": 31,
+      "contacts": 3
+    },
+    {
+      "source_department": 7,
+      "target_department": 32,
+      "contacts": 4
+    },
+    {
+      "source_department": 7,
+      "target_department": 34,
+      "contacts": 16
+    },
+    {
+      "source_department": 7,
+      "target_department": 35,
+      "contacts": 12
+    },
+    {
+      "source_department": 7,
+      "target_department": 36,
+      "contacts": 64
+    },
+    {
+      "source_department": 7,
+      "target_department": 37,
+      "contacts": 11
+    },
+    {
+      "source_department": 7,
+      "target_department": 38,
+      "contacts": 3
+    },
+    {
+      "source_department": 7,
+      "target_department": 39,
+      "contacts": 4
+    },
+    {
+      "source_department": 7,
+      "target_department": 41,
+      "contacts": 1
+    },
+    {
+      "source_department": 8,
+      "target_department": 0,
+      "contacts": 3
+    },
+    {
+      "source_department": 8,
+      "target_department": 1,
+      "contacts": 6
+    },
+    {
+      "source_department": 8,
+      "target_department": 2,
+      "contacts": 4
+    },
+    {
+      "source_department": 8,
+      "target_department": 4,
+      "contacts": 39
+    },
+    {
+      "source_department": 8,
+      "target_department": 5,
+      "contacts": 4
+    },
+    {
+      "source_department": 8,
+      "target_department": 6,
+      "contacts": 4
+    },
+    {
+      "source_department": 8,
+      "target_department": 7,
+      "contacts": 3
+    },
+    {
+      "source_department": 8,
+      "target_department": 8,
+      "contacts": 134
+    },
+    {
+      "source_department": 8,
+      "target_department": 9,
+      "contacts": 10
+    },
+    {
+      "source_department": 8,
+      "target_department": 10,
+      "contacts": 11
+    },
+    {
+      "source_department": 8,
+      "target_department": 11,
+      "contacts": 3
+    },
+    {
+      "source_department": 8,
+      "target_department": 13,
+      "contacts": 5
+    },
+    {
+      "source_department": 8,
+      "target_department": 14,
+      "contacts": 8
+    },
+    {
+      "source_department": 8,
+      "target_department": 15,
+      "contacts": 60
+    },
+    {
+      "source_department": 8,
+      "target_department": 16,
+      "contacts": 1
+    },
+    {
+      "source_department": 8,
+      "target_department": 17,
+      "contacts": 1
+    },
+    {
+      "source_department": 8,
+      "target_department": 19,
+      "contacts": 2
+    },
+    {
+      "source_department": 8,
+      "target_department": 20,
+      "contacts": 6
+    },
+    {
+      "source_department": 8,
+      "target_department": 21,
+      "contacts": 4
+    },
+    {
+      "source_department": 8,
+      "target_department": 22,
+      "contacts": 16
+    },
+    {
+      "source_department": 8,
+      "target_department": 23,
+      "contacts": 3
+    },
+    {
+      "source_department": 8,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 8,
+      "target_department": 25,
+      "contacts": 5
+    },
+    {
+      "source_department": 8,
+      "target_department": 26,
+      "contacts": 10
+    },
+    {
+      "source_department": 8,
+      "target_department": 27,
+      "contacts": 7
+    },
+    {
+      "source_department": 8,
+      "target_department": 28,
+      "contacts": 2
+    },
+    {
+      "source_department": 8,
+      "target_department": 29,
+      "contacts": 6
+    },
+    {
+      "source_department": 8,
+      "target_department": 31,
+      "contacts": 2
+    },
+    {
+      "source_department": 8,
+      "target_department": 34,
+      "contacts": 21
+    },
+    {
+      "source_department": 8,
+      "target_department": 35,
+      "contacts": 6
+    },
+    {
+      "source_department": 8,
+      "target_department": 36,
+      "contacts": 46
+    },
+    {
+      "source_department": 8,
+      "target_department": 37,
+      "contacts": 3
+    },
+    {
+      "source_department": 8,
+      "target_department": 38,
+      "contacts": 11
+    },
+    {
+      "source_department": 8,
+      "target_department": 39,
+      "contacts": 2
+    },
+    {
+      "source_department": 8,
+      "target_department": 41,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 0,
+      "contacts": 3
+    },
+    {
+      "source_department": 9,
+      "target_department": 1,
+      "contacts": 27
+    },
+    {
+      "source_department": 9,
+      "target_department": 2,
+      "contacts": 11
+    },
+    {
+      "source_department": 9,
+      "target_department": 3,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 4,
+      "contacts": 15
+    },
+    {
+      "source_department": 9,
+      "target_department": 5,
+      "contacts": 7
+    },
+    {
+      "source_department": 9,
+      "target_department": 6,
+      "contacts": 11
+    },
+    {
+      "source_department": 9,
+      "target_department": 7,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 8,
+      "contacts": 12
+    },
+    {
+      "source_department": 9,
+      "target_department": 9,
+      "contacts": 146
+    },
+    {
+      "source_department": 9,
+      "target_department": 10,
+      "contacts": 5
+    },
+    {
+      "source_department": 9,
+      "target_department": 11,
+      "contacts": 8
+    },
+    {
+      "source_department": 9,
+      "target_department": 13,
+      "contacts": 7
+    },
+    {
+      "source_department": 9,
+      "target_department": 14,
+      "contacts": 18
+    },
+    {
+      "source_department": 9,
+      "target_department": 15,
+      "contacts": 54
+    },
+    {
+      "source_department": 9,
+      "target_department": 16,
+      "contacts": 2
+    },
+    {
+      "source_department": 9,
+      "target_department": 17,
+      "contacts": 3
+    },
+    {
+      "source_department": 9,
+      "target_department": 19,
+      "contacts": 2
+    },
+    {
+      "source_department": 9,
+      "target_department": 20,
+      "contacts": 10
+    },
+    {
+      "source_department": 9,
+      "target_department": 21,
+      "contacts": 10
+    },
+    {
+      "source_department": 9,
+      "target_department": 22,
+      "contacts": 13
+    },
+    {
+      "source_department": 9,
+      "target_department": 23,
+      "contacts": 5
+    },
+    {
+      "source_department": 9,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 25,
+      "contacts": 10
+    },
+    {
+      "source_department": 9,
+      "target_department": 26,
+      "contacts": 15
+    },
+    {
+      "source_department": 9,
+      "target_department": 27,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 28,
+      "contacts": 2
+    },
+    {
+      "source_department": 9,
+      "target_department": 29,
+      "contacts": 5
+    },
+    {
+      "source_department": 9,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 31,
+      "contacts": 2
+    },
+    {
+      "source_department": 9,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 34,
+      "contacts": 16
+    },
+    {
+      "source_department": 9,
+      "target_department": 35,
+      "contacts": 10
+    },
+    {
+      "source_department": 9,
+      "target_department": 36,
+      "contacts": 46
+    },
+    {
+      "source_department": 9,
+      "target_department": 37,
+      "contacts": 3
+    },
+    {
+      "source_department": 9,
+      "target_department": 38,
+      "contacts": 24
+    },
+    {
+      "source_department": 9,
+      "target_department": 39,
+      "contacts": 1
+    },
+    {
+      "source_department": 9,
+      "target_department": 40,
+      "contacts": 1
+    },
+    {
+      "source_department": 10,
+      "target_department": 0,
+      "contacts": 2
+    },
+    {
+      "source_department": 10,
+      "target_department": 1,
+      "contacts": 16
+    },
+    {
+      "source_department": 10,
+      "target_department": 2,
+      "contacts": 8
+    },
+    {
+      "source_department": 10,
+      "target_department": 3,
+      "contacts": 9
+    },
+    {
+      "source_department": 10,
+      "target_department": 4,
+      "contacts": 70
+    },
+    {
+      "source_department": 10,
+      "target_department": 5,
+      "contacts": 16
+    },
+    {
+      "source_department": 10,
+      "target_department": 6,
+      "contacts": 4
+    },
+    {
+      "source_department": 10,
+      "target_department": 7,
+      "contacts": 5
+    },
+    {
+      "source_department": 10,
+      "target_department": 8,
+      "contacts": 12
+    },
+    {
+      "source_department": 10,
+      "target_department": 9,
+      "contacts": 7
+    },
+    {
+      "source_department": 10,
+      "target_department": 10,
+      "contacts": 472
+    },
+    {
+      "source_department": 10,
+      "target_department": 11,
+      "contacts": 97
+    },
+    {
+      "source_department": 10,
+      "target_department": 12,
+      "contacts": 15
+    },
+    {
+      "source_department": 10,
+      "target_department": 13,
+      "contacts": 106
+    },
+    {
+      "source_department": 10,
+      "target_department": 14,
+      "contacts": 10
+    },
+    {
+      "source_department": 10,
+      "target_department": 15,
+      "contacts": 12
+    },
+    {
+      "source_department": 10,
+      "target_department": 16,
+      "contacts": 3
+    },
+    {
+      "source_department": 10,
+      "target_department": 17,
+      "contacts": 4
+    },
+    {
+      "source_department": 10,
+      "target_department": 18,
+      "contacts": 1
+    },
+    {
+      "source_department": 10,
+      "target_department": 19,
+      "contacts": 4
+    },
+    {
+      "source_department": 10,
+      "target_department": 20,
+      "contacts": 27
+    },
+    {
+      "source_department": 10,
+      "target_department": 21,
+      "contacts": 7
+    },
+    {
+      "source_department": 10,
+      "target_department": 22,
+      "contacts": 29
+    },
+    {
+      "source_department": 10,
+      "target_department": 23,
+      "contacts": 7
+    },
+    {
+      "source_department": 10,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 10,
+      "target_department": 25,
+      "contacts": 13
+    },
+    {
+      "source_department": 10,
+      "target_department": 26,
+      "contacts": 12
+    },
+    {
+      "source_department": 10,
+      "target_department": 27,
+      "contacts": 5
+    },
+    {
+      "source_department": 10,
+      "target_department": 28,
+      "contacts": 5
+    },
+    {
+      "source_department": 10,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 10,
+      "target_department": 31,
+      "contacts": 3
+    },
+    {
+      "source_department": 10,
+      "target_department": 34,
+      "contacts": 23
+    },
+    {
+      "source_department": 10,
+      "target_department": 35,
+      "contacts": 15
+    },
+    {
+      "source_department": 10,
+      "target_department": 36,
+      "contacts": 81
+    },
+    {
+      "source_department": 10,
+      "target_department": 37,
+      "contacts": 14
+    },
+    {
+      "source_department": 10,
+      "target_department": 38,
+      "contacts": 12
+    },
+    {
+      "source_department": 10,
+      "target_department": 40,
+      "contacts": 3
+    },
+    {
+      "source_department": 11,
+      "target_department": 0,
+      "contacts": 2
+    },
+    {
+      "source_department": 11,
+      "target_department": 1,
+      "contacts": 6
+    },
+    {
+      "source_department": 11,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 11,
+      "target_department": 4,
+      "contacts": 34
+    },
+    {
+      "source_department": 11,
+      "target_department": 5,
+      "contacts": 14
+    },
+    {
+      "source_department": 11,
+      "target_department": 7,
+      "contacts": 2
+    },
+    {
+      "source_department": 11,
+      "target_department": 8,
+      "contacts": 5
+    },
+    {
+      "source_department": 11,
+      "target_department": 9,
+      "contacts": 6
+    },
+    {
+      "source_department": 11,
+      "target_department": 10,
+      "contacts": 93
+    },
+    {
+      "source_department": 11,
+      "target_department": 11,
+      "contacts": 339
+    },
+    {
+      "source_department": 11,
+      "target_department": 12,
+      "contacts": 2
+    },
+    {
+      "source_department": 11,
+      "target_department": 13,
+      "contacts": 91
+    },
+    {
+      "source_department": 11,
+      "target_department": 14,
+      "contacts": 7
+    },
+    {
+      "source_department": 11,
+      "target_department": 15,
+      "contacts": 13
+    },
+    {
+      "source_department": 11,
+      "target_department": 17,
+      "contacts": 4
+    },
+    {
+      "source_department": 11,
+      "target_department": 20,
+      "contacts": 6
+    },
+    {
+      "source_department": 11,
+      "target_department": 21,
+      "contacts": 2
+    },
+    {
+      "source_department": 11,
+      "target_department": 22,
+      "contacts": 3
+    },
+    {
+      "source_department": 11,
+      "target_department": 25,
+      "contacts": 4
+    },
+    {
+      "source_department": 11,
+      "target_department": 26,
+      "contacts": 14
+    },
+    {
+      "source_department": 11,
+      "target_department": 28,
+      "contacts": 1
+    },
+    {
+      "source_department": 11,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 11,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 11,
+      "target_department": 31,
+      "contacts": 2
+    },
+    {
+      "source_department": 11,
+      "target_department": 34,
+      "contacts": 14
+    },
+    {
+      "source_department": 11,
+      "target_department": 35,
+      "contacts": 8
+    },
+    {
+      "source_department": 11,
+      "target_department": 36,
+      "contacts": 42
+    },
+    {
+      "source_department": 11,
+      "target_department": 37,
+      "contacts": 6
+    },
+    {
+      "source_department": 11,
+      "target_department": 38,
+      "contacts": 1
+    },
+    {
+      "source_department": 11,
+      "target_department": 39,
+      "contacts": 1
+    },
+    {
+      "source_department": 11,
+      "target_department": 40,
+      "contacts": 1
+    },
+    {
+      "source_department": 12,
+      "target_department": 4,
+      "contacts": 2
+    },
+    {
+      "source_department": 12,
+      "target_department": 10,
+      "contacts": 17
+    },
+    {
+      "source_department": 12,
+      "target_department": 11,
+      "contacts": 4
+    },
+    {
+      "source_department": 12,
+      "target_department": 12,
+      "contacts": 5
+    },
+    {
+      "source_department": 12,
+      "target_department": 13,
+      "contacts": 10
+    },
+    {
+      "source_department": 12,
+      "target_department": 14,
+      "contacts": 1
+    },
+    {
+      "source_department": 12,
+      "target_department": 20,
+      "contacts": 3
+    },
+    {
+      "source_department": 12,
+      "target_department": 22,
+      "contacts": 2
+    },
+    {
+      "source_department": 12,
+      "target_department": 25,
+      "contacts": 2
+    },
+    {
+      "source_department": 12,
+      "target_department": 26,
+      "contacts": 2
+    },
+    {
+      "source_department": 12,
+      "target_department": 34,
+      "contacts": 5
+    },
+    {
+      "source_department": 12,
+      "target_department": 35,
+      "contacts": 4
+    },
+    {
+      "source_department": 12,
+      "target_department": 36,
+      "contacts": 13
+    },
+    {
+      "source_department": 12,
+      "target_department": 37,
+      "contacts": 3
+    },
+    {
+      "source_department": 13,
+      "target_department": 0,
+      "contacts": 5
+    },
+    {
+      "source_department": 13,
+      "target_department": 1,
+      "contacts": 11
+    },
+    {
+      "source_department": 13,
+      "target_department": 2,
+      "contacts": 10
+    },
+    {
+      "source_department": 13,
+      "target_department": 3,
+      "contacts": 12
+    },
+    {
+      "source_department": 13,
+      "target_department": 4,
+      "contacts": 57
+    },
+    {
+      "source_department": 13,
+      "target_department": 5,
+      "contacts": 14
+    },
+    {
+      "source_department": 13,
+      "target_department": 6,
+      "contacts": 12
+    },
+    {
+      "source_department": 13,
+      "target_department": 7,
+      "contacts": 3
+    },
+    {
+      "source_department": 13,
+      "target_department": 8,
+      "contacts": 5
+    },
+    {
+      "source_department": 13,
+      "target_department": 9,
+      "contacts": 6
+    },
+    {
+      "source_department": 13,
+      "target_department": 10,
+      "contacts": 121
+    },
+    {
+      "source_department": 13,
+      "target_department": 11,
+      "contacts": 113
+    },
+    {
+      "source_department": 13,
+      "target_department": 12,
+      "contacts": 8
+    },
+    {
+      "source_department": 13,
+      "target_department": 13,
+      "contacts": 279
+    },
+    {
+      "source_department": 13,
+      "target_department": 14,
+      "contacts": 12
+    },
+    {
+      "source_department": 13,
+      "target_department": 15,
+      "contacts": 5
+    },
+    {
+      "source_department": 13,
+      "target_department": 16,
+      "contacts": 2
+    },
+    {
+      "source_department": 13,
+      "target_department": 17,
+      "contacts": 2
+    },
+    {
+      "source_department": 13,
+      "target_department": 19,
+      "contacts": 2
+    },
+    {
+      "source_department": 13,
+      "target_department": 20,
+      "contacts": 25
+    },
+    {
+      "source_department": 13,
+      "target_department": 21,
+      "contacts": 4
+    },
+    {
+      "source_department": 13,
+      "target_department": 22,
+      "contacts": 30
+    },
+    {
+      "source_department": 13,
+      "target_department": 23,
+      "contacts": 2
+    },
+    {
+      "source_department": 13,
+      "target_department": 24,
+      "contacts": 2
+    },
+    {
+      "source_department": 13,
+      "target_department": 25,
+      "contacts": 18
+    },
+    {
+      "source_department": 13,
+      "target_department": 26,
+      "contacts": 17
+    },
+    {
+      "source_department": 13,
+      "target_department": 27,
+      "contacts": 2
+    },
+    {
+      "source_department": 13,
+      "target_department": 28,
+      "contacts": 4
+    },
+    {
+      "source_department": 13,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 13,
+      "target_department": 31,
+      "contacts": 1
+    },
+    {
+      "source_department": 13,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 13,
+      "target_department": 34,
+      "contacts": 31
+    },
+    {
+      "source_department": 13,
+      "target_department": 35,
+      "contacts": 14
+    },
+    {
+      "source_department": 13,
+      "target_department": 36,
+      "contacts": 46
+    },
+    {
+      "source_department": 13,
+      "target_department": 37,
+      "contacts": 7
+    },
+    {
+      "source_department": 13,
+      "target_department": 38,
+      "contacts": 8
+    },
+    {
+      "source_department": 13,
+      "target_department": 40,
+      "contacts": 4
+    },
+    {
+      "source_department": 14,
+      "target_department": 0,
+      "contacts": 8
+    },
+    {
+      "source_department": 14,
+      "target_department": 1,
+      "contacts": 22
+    },
+    {
+      "source_department": 14,
+      "target_department": 2,
+      "contacts": 3
+    },
+    {
+      "source_department": 14,
+      "target_department": 3,
+      "contacts": 3
+    },
+    {
+      "source_department": 14,
+      "target_department": 4,
+      "contacts": 71
+    },
+    {
+      "source_department": 14,
+      "target_department": 5,
+      "contacts": 15
+    },
+    {
+      "source_department": 14,
+      "target_department": 6,
+      "contacts": 6
+    },
+    {
+      "source_department": 14,
+      "target_department": 7,
+      "contacts": 19
+    },
+    {
+      "source_department": 14,
+      "target_department": 8,
+      "contacts": 6
+    },
+    {
+      "source_department": 14,
+      "target_department": 9,
+      "contacts": 17
+    },
+    {
+      "source_department": 14,
+      "target_department": 10,
+      "contacts": 5
+    },
+    {
+      "source_department": 14,
+      "target_department": 11,
+      "contacts": 5
+    },
+    {
+      "source_department": 14,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 14,
+      "target_department": 13,
+      "contacts": 8
+    },
+    {
+      "source_department": 14,
+      "target_department": 14,
+      "contacts": 1506
+    },
+    {
+      "source_department": 14,
+      "target_department": 15,
+      "contacts": 25
+    },
+    {
+      "source_department": 14,
+      "target_department": 16,
+      "contacts": 4
+    },
+    {
+      "source_department": 14,
+      "target_department": 17,
+      "contacts": 6
+    },
+    {
+      "source_department": 14,
+      "target_department": 19,
+      "contacts": 18
+    },
+    {
+      "source_department": 14,
+      "target_department": 20,
+      "contacts": 3
+    },
+    {
+      "source_department": 14,
+      "target_department": 21,
+      "contacts": 11
+    },
+    {
+      "source_department": 14,
+      "target_department": 22,
+      "contacts": 11
+    },
+    {
+      "source_department": 14,
+      "target_department": 23,
+      "contacts": 6
+    },
+    {
+      "source_department": 14,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 14,
+      "target_department": 25,
+      "contacts": 20
+    },
+    {
+      "source_department": 14,
+      "target_department": 26,
+      "contacts": 19
+    },
+    {
+      "source_department": 14,
+      "target_department": 27,
+      "contacts": 4
+    },
+    {
+      "source_department": 14,
+      "target_department": 28,
+      "contacts": 4
+    },
+    {
+      "source_department": 14,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 14,
+      "target_department": 30,
+      "contacts": 2
+    },
+    {
+      "source_department": 14,
+      "target_department": 31,
+      "contacts": 5
+    },
+    {
+      "source_department": 14,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 14,
+      "target_department": 34,
+      "contacts": 36
+    },
+    {
+      "source_department": 14,
+      "target_department": 35,
+      "contacts": 29
+    },
+    {
+      "source_department": 14,
+      "target_department": 36,
+      "contacts": 114
+    },
+    {
+      "source_department": 14,
+      "target_department": 37,
+      "contacts": 9
+    },
+    {
+      "source_department": 14,
+      "target_department": 38,
+      "contacts": 10
+    },
+    {
+      "source_department": 14,
+      "target_department": 39,
+      "contacts": 8
+    },
+    {
+      "source_department": 14,
+      "target_department": 40,
+      "contacts": 1
+    },
+    {
+      "source_department": 15,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 15,
+      "target_department": 1,
+      "contacts": 60
+    },
+    {
+      "source_department": 15,
+      "target_department": 2,
+      "contacts": 2
+    },
+    {
+      "source_department": 15,
+      "target_department": 3,
+      "contacts": 3
+    },
+    {
+      "source_department": 15,
+      "target_department": 4,
+      "contacts": 40
+    },
+    {
+      "source_department": 15,
+      "target_department": 5,
+      "contacts": 5
+    },
+    {
+      "source_department": 15,
+      "target_department": 6,
+      "contacts": 5
+    },
+    {
+      "source_department": 15,
+      "target_department": 7,
+      "contacts": 9
+    },
+    {
+      "source_department": 15,
+      "target_department": 8,
+      "contacts": 60
+    },
+    {
+      "source_department": 15,
+      "target_department": 9,
+      "contacts": 57
+    },
+    {
+      "source_department": 15,
+      "target_department": 10,
+      "contacts": 9
+    },
+    {
+      "source_department": 15,
+      "target_department": 11,
+      "contacts": 14
+    },
+    {
+      "source_department": 15,
+      "target_department": 12,
+      "contacts": 2
+    },
+    {
+      "source_department": 15,
+      "target_department": 13,
+      "contacts": 9
+    },
+    {
+      "source_department": 15,
+      "target_department": 14,
+      "contacts": 39
+    },
+    {
+      "source_department": 15,
+      "target_department": 15,
+      "contacts": 357
+    },
+    {
+      "source_department": 15,
+      "target_department": 16,
+      "contacts": 6
+    },
+    {
+      "source_department": 15,
+      "target_department": 17,
+      "contacts": 11
+    },
+    {
+      "source_department": 15,
+      "target_department": 18,
+      "contacts": 1
+    },
+    {
+      "source_department": 15,
+      "target_department": 19,
+      "contacts": 2
+    },
+    {
+      "source_department": 15,
+      "target_department": 20,
+      "contacts": 5
+    },
+    {
+      "source_department": 15,
+      "target_department": 21,
+      "contacts": 11
+    },
+    {
+      "source_department": 15,
+      "target_department": 22,
+      "contacts": 6
+    },
+    {
+      "source_department": 15,
+      "target_department": 23,
+      "contacts": 4
+    },
+    {
+      "source_department": 15,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 15,
+      "target_department": 25,
+      "contacts": 14
+    },
+    {
+      "source_department": 15,
+      "target_department": 26,
+      "contacts": 28
+    },
+    {
+      "source_department": 15,
+      "target_department": 27,
+      "contacts": 1
+    },
+    {
+      "source_department": 15,
+      "target_department": 28,
+      "contacts": 1
+    },
+    {
+      "source_department": 15,
+      "target_department": 29,
+      "contacts": 38
+    },
+    {
+      "source_department": 15,
+      "target_department": 31,
+      "contacts": 3
+    },
+    {
+      "source_department": 15,
+      "target_department": 32,
+      "contacts": 2
+    },
+    {
+      "source_department": 15,
+      "target_department": 34,
+      "contacts": 53
+    },
+    {
+      "source_department": 15,
+      "target_department": 35,
+      "contacts": 42
+    },
+    {
+      "source_department": 15,
+      "target_department": 36,
+      "contacts": 125
+    },
+    {
+      "source_department": 15,
+      "target_department": 37,
+      "contacts": 14
+    },
+    {
+      "source_department": 15,
+      "target_department": 38,
+      "contacts": 27
+    },
+    {
+      "source_department": 15,
+      "target_department": 39,
+      "contacts": 1
+    },
+    {
+      "source_department": 15,
+      "target_department": 40,
+      "contacts": 2
+    },
+    {
+      "source_department": 15,
+      "target_department": 41,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 0,
+      "contacts": 2
+    },
+    {
+      "source_department": 16,
+      "target_department": 1,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 3,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 4,
+      "contacts": 9
+    },
+    {
+      "source_department": 16,
+      "target_department": 5,
+      "contacts": 4
+    },
+    {
+      "source_department": 16,
+      "target_department": 6,
+      "contacts": 2
+    },
+    {
+      "source_department": 16,
+      "target_department": 7,
+      "contacts": 2
+    },
+    {
+      "source_department": 16,
+      "target_department": 8,
+      "contacts": 2
+    },
+    {
+      "source_department": 16,
+      "target_department": 9,
+      "contacts": 2
+    },
+    {
+      "source_department": 16,
+      "target_department": 10,
+      "contacts": 2
+    },
+    {
+      "source_department": 16,
+      "target_department": 11,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 13,
+      "contacts": 3
+    },
+    {
+      "source_department": 16,
+      "target_department": 14,
+      "contacts": 8
+    },
+    {
+      "source_department": 16,
+      "target_department": 15,
+      "contacts": 4
+    },
+    {
+      "source_department": 16,
+      "target_department": 16,
+      "contacts": 236
+    },
+    {
+      "source_department": 16,
+      "target_department": 17,
+      "contacts": 18
+    },
+    {
+      "source_department": 16,
+      "target_department": 19,
+      "contacts": 4
+    },
+    {
+      "source_department": 16,
+      "target_department": 20,
+      "contacts": 3
+    },
+    {
+      "source_department": 16,
+      "target_department": 21,
+      "contacts": 11
+    },
+    {
+      "source_department": 16,
+      "target_department": 22,
+      "contacts": 4
+    },
+    {
+      "source_department": 16,
+      "target_department": 23,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 25,
+      "contacts": 10
+    },
+    {
+      "source_department": 16,
+      "target_department": 26,
+      "contacts": 4
+    },
+    {
+      "source_department": 16,
+      "target_department": 27,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 28,
+      "contacts": 3
+    },
+    {
+      "source_department": 16,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 16,
+      "target_department": 34,
+      "contacts": 19
+    },
+    {
+      "source_department": 16,
+      "target_department": 35,
+      "contacts": 15
+    },
+    {
+      "source_department": 16,
+      "target_department": 36,
+      "contacts": 55
+    },
+    {
+      "source_department": 16,
+      "target_department": 37,
+      "contacts": 11
+    },
+    {
+      "source_department": 16,
+      "target_department": 38,
+      "contacts": 16
+    },
+    {
+      "source_department": 16,
+      "target_department": 40,
+      "contacts": 1
+    },
+    {
+      "source_department": 17,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 17,
+      "target_department": 1,
+      "contacts": 2
+    },
+    {
+      "source_department": 17,
+      "target_department": 3,
+      "contacts": 3
+    },
+    {
+      "source_department": 17,
+      "target_department": 4,
+      "contacts": 12
+    },
+    {
+      "source_department": 17,
+      "target_department": 5,
+      "contacts": 4
+    },
+    {
+      "source_department": 17,
+      "target_department": 7,
+      "contacts": 3
+    },
+    {
+      "source_department": 17,
+      "target_department": 8,
+      "contacts": 1
+    },
+    {
+      "source_department": 17,
+      "target_department": 9,
+      "contacts": 4
+    },
+    {
+      "source_department": 17,
+      "target_department": 10,
+      "contacts": 3
+    },
+    {
+      "source_department": 17,
+      "target_department": 11,
+      "contacts": 2
+    },
+    {
+      "source_department": 17,
+      "target_department": 13,
+      "contacts": 2
+    },
+    {
+      "source_department": 17,
+      "target_department": 14,
+      "contacts": 5
+    },
+    {
+      "source_department": 17,
+      "target_department": 15,
+      "contacts": 6
+    },
+    {
+      "source_department": 17,
+      "target_department": 16,
+      "contacts": 19
+    },
+    {
+      "source_department": 17,
+      "target_department": 17,
+      "contacts": 441
+    },
+    {
+      "source_department": 17,
+      "target_department": 19,
+      "contacts": 5
+    },
+    {
+      "source_department": 17,
+      "target_department": 20,
+      "contacts": 6
+    },
+    {
+      "source_department": 17,
+      "target_department": 21,
+      "contacts": 14
+    },
+    {
+      "source_department": 17,
+      "target_department": 22,
+      "contacts": 3
+    },
+    {
+      "source_department": 17,
+      "target_department": 23,
+      "contacts": 4
+    },
+    {
+      "source_department": 17,
+      "target_department": 25,
+      "contacts": 12
+    },
+    {
+      "source_department": 17,
+      "target_department": 26,
+      "contacts": 16
+    },
+    {
+      "source_department": 17,
+      "target_department": 27,
+      "contacts": 1
+    },
+    {
+      "source_department": 17,
+      "target_department": 28,
+      "contacts": 5
+    },
+    {
+      "source_department": 17,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 17,
+      "target_department": 32,
+      "contacts": 10
+    },
+    {
+      "source_department": 17,
+      "target_department": 34,
+      "contacts": 16
+    },
+    {
+      "source_department": 17,
+      "target_department": 35,
+      "contacts": 12
+    },
+    {
+      "source_department": 17,
+      "target_department": 36,
+      "contacts": 32
+    },
+    {
+      "source_department": 17,
+      "target_department": 37,
+      "contacts": 6
+    },
+    {
+      "source_department": 17,
+      "target_department": 38,
+      "contacts": 6
+    },
+    {
+      "source_department": 17,
+      "target_department": 40,
+      "contacts": 3
+    },
+    {
+      "source_department": 19,
+      "target_department": 1,
+      "contacts": 2
+    },
+    {
+      "source_department": 19,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 19,
+      "target_department": 4,
+      "contacts": 16
+    },
+    {
+      "source_department": 19,
+      "target_department": 5,
+      "contacts": 4
+    },
+    {
+      "source_department": 19,
+      "target_department": 6,
+      "contacts": 4
+    },
+    {
+      "source_department": 19,
+      "target_department": 8,
+      "contacts": 3
+    },
+    {
+      "source_department": 19,
+      "target_department": 9,
+      "contacts": 2
+    },
+    {
+      "source_department": 19,
+      "target_department": 10,
+      "contacts": 4
+    },
+    {
+      "source_department": 19,
+      "target_department": 13,
+      "contacts": 3
+    },
+    {
+      "source_department": 19,
+      "target_department": 14,
+      "contacts": 19
+    },
+    {
+      "source_department": 19,
+      "target_department": 15,
+      "contacts": 6
+    },
+    {
+      "source_department": 19,
+      "target_department": 16,
+      "contacts": 10
+    },
+    {
+      "source_department": 19,
+      "target_department": 17,
+      "contacts": 12
+    },
+    {
+      "source_department": 19,
+      "target_department": 19,
+      "contacts": 306
+    },
+    {
+      "source_department": 19,
+      "target_department": 20,
+      "contacts": 27
+    },
+    {
+      "source_department": 19,
+      "target_department": 21,
+      "contacts": 47
+    },
+    {
+      "source_department": 19,
+      "target_department": 22,
+      "contacts": 15
+    },
+    {
+      "source_department": 19,
+      "target_department": 23,
+      "contacts": 3
+    },
+    {
+      "source_department": 19,
+      "target_department": 25,
+      "contacts": 12
+    },
+    {
+      "source_department": 19,
+      "target_department": 26,
+      "contacts": 15
+    },
+    {
+      "source_department": 19,
+      "target_department": 28,
+      "contacts": 13
+    },
+    {
+      "source_department": 19,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 19,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 19,
+      "target_department": 31,
+      "contacts": 2
+    },
+    {
+      "source_department": 19,
+      "target_department": 32,
+      "contacts": 9
+    },
+    {
+      "source_department": 19,
+      "target_department": 34,
+      "contacts": 27
+    },
+    {
+      "source_department": 19,
+      "target_department": 35,
+      "contacts": 16
+    },
+    {
+      "source_department": 19,
+      "target_department": 36,
+      "contacts": 70
+    },
+    {
+      "source_department": 19,
+      "target_department": 37,
+      "contacts": 12
+    },
+    {
+      "source_department": 19,
+      "target_department": 38,
+      "contacts": 7
+    },
+    {
+      "source_department": 19,
+      "target_department": 41,
+      "contacts": 1
+    },
+    {
+      "source_department": 20,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 20,
+      "target_department": 1,
+      "contacts": 2
+    },
+    {
+      "source_department": 20,
+      "target_department": 2,
+      "contacts": 2
+    },
+    {
+      "source_department": 20,
+      "target_department": 4,
+      "contacts": 17
+    },
+    {
+      "source_department": 20,
+      "target_department": 5,
+      "contacts": 2
+    },
+    {
+      "source_department": 20,
+      "target_department": 6,
+      "contacts": 5
+    },
+    {
+      "source_department": 20,
+      "target_department": 7,
+      "contacts": 1
+    },
+    {
+      "source_department": 20,
+      "target_department": 8,
+      "contacts": 7
+    },
+    {
+      "source_department": 20,
+      "target_department": 9,
+      "contacts": 12
+    },
+    {
+      "source_department": 20,
+      "target_department": 10,
+      "contacts": 34
+    },
+    {
+      "source_department": 20,
+      "target_department": 11,
+      "contacts": 5
+    },
+    {
+      "source_department": 20,
+      "target_department": 12,
+      "contacts": 3
+    },
+    {
+      "source_department": 20,
+      "target_department": 13,
+      "contacts": 29
+    },
+    {
+      "source_department": 20,
+      "target_department": 14,
+      "contacts": 4
+    },
+    {
+      "source_department": 20,
+      "target_department": 15,
+      "contacts": 8
+    },
+    {
+      "source_department": 20,
+      "target_department": 16,
+      "contacts": 5
+    },
+    {
+      "source_department": 20,
+      "target_department": 17,
+      "contacts": 9
+    },
+    {
+      "source_department": 20,
+      "target_department": 19,
+      "contacts": 27
+    },
+    {
+      "source_department": 20,
+      "target_department": 20,
+      "contacts": 70
+    },
+    {
+      "source_department": 20,
+      "target_department": 21,
+      "contacts": 62
+    },
+    {
+      "source_department": 20,
+      "target_department": 22,
+      "contacts": 38
+    },
+    {
+      "source_department": 20,
+      "target_department": 23,
+      "contacts": 1
+    },
+    {
+      "source_department": 20,
+      "target_department": 25,
+      "contacts": 7
+    },
+    {
+      "source_department": 20,
+      "target_department": 26,
+      "contacts": 6
+    },
+    {
+      "source_department": 20,
+      "target_department": 27,
+      "contacts": 2
+    },
+    {
+      "source_department": 20,
+      "target_department": 28,
+      "contacts": 13
+    },
+    {
+      "source_department": 20,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 20,
+      "target_department": 32,
+      "contacts": 6
+    },
+    {
+      "source_department": 20,
+      "target_department": 34,
+      "contacts": 12
+    },
+    {
+      "source_department": 20,
+      "target_department": 35,
+      "contacts": 6
+    },
+    {
+      "source_department": 20,
+      "target_department": 36,
+      "contacts": 24
+    },
+    {
+      "source_department": 20,
+      "target_department": 37,
+      "contacts": 5
+    },
+    {
+      "source_department": 20,
+      "target_department": 38,
+      "contacts": 5
+    },
+    {
+      "source_department": 21,
+      "target_department": 0,
+      "contacts": 5
+    },
+    {
+      "source_department": 21,
+      "target_department": 1,
+      "contacts": 14
+    },
+    {
+      "source_department": 21,
+      "target_department": 3,
+      "contacts": 1
+    },
+    {
+      "source_department": 21,
+      "target_department": 4,
+      "contacts": 20
+    },
+    {
+      "source_department": 21,
+      "target_department": 5,
+      "contacts": 4
+    },
+    {
+      "source_department": 21,
+      "target_department": 6,
+      "contacts": 9
+    },
+    {
+      "source_department": 21,
+      "target_department": 7,
+      "contacts": 1
+    },
+    {
+      "source_department": 21,
+      "target_department": 8,
+      "contacts": 3
+    },
+    {
+      "source_department": 21,
+      "target_department": 9,
+      "contacts": 10
+    },
+    {
+      "source_department": 21,
+      "target_department": 10,
+      "contacts": 5
+    },
+    {
+      "source_department": 21,
+      "target_department": 11,
+      "contacts": 2
+    },
+    {
+      "source_department": 21,
+      "target_department": 13,
+      "contacts": 5
+    },
+    {
+      "source_department": 21,
+      "target_department": 14,
+      "contacts": 12
+    },
+    {
+      "source_department": 21,
+      "target_department": 15,
+      "contacts": 15
+    },
+    {
+      "source_department": 21,
+      "target_department": 16,
+      "contacts": 10
+    },
+    {
+      "source_department": 21,
+      "target_department": 17,
+      "contacts": 15
+    },
+    {
+      "source_department": 21,
+      "target_department": 18,
+      "contacts": 1
+    },
+    {
+      "source_department": 21,
+      "target_department": 19,
+      "contacts": 32
+    },
+    {
+      "source_department": 21,
+      "target_department": 20,
+      "contacts": 62
+    },
+    {
+      "source_department": 21,
+      "target_department": 21,
+      "contacts": 601
+    },
+    {
+      "source_department": 21,
+      "target_department": 22,
+      "contacts": 159
+    },
+    {
+      "source_department": 21,
+      "target_department": 23,
+      "contacts": 1
+    },
+    {
+      "source_department": 21,
+      "target_department": 25,
+      "contacts": 45
+    },
+    {
+      "source_department": 21,
+      "target_department": 26,
+      "contacts": 18
+    },
+    {
+      "source_department": 21,
+      "target_department": 27,
+      "contacts": 2
+    },
+    {
+      "source_department": 21,
+      "target_department": 28,
+      "contacts": 41
+    },
+    {
+      "source_department": 21,
+      "target_department": 29,
+      "contacts": 5
+    },
+    {
+      "source_department": 21,
+      "target_department": 30,
+      "contacts": 2
+    },
+    {
+      "source_department": 21,
+      "target_department": 32,
+      "contacts": 77
+    },
+    {
+      "source_department": 21,
+      "target_department": 34,
+      "contacts": 25
+    },
+    {
+      "source_department": 21,
+      "target_department": 35,
+      "contacts": 21
+    },
+    {
+      "source_department": 21,
+      "target_department": 36,
+      "contacts": 62
+    },
+    {
+      "source_department": 21,
+      "target_department": 37,
+      "contacts": 14
+    },
+    {
+      "source_department": 21,
+      "target_department": 38,
+      "contacts": 15
+    },
+    {
+      "source_department": 21,
+      "target_department": 40,
+      "contacts": 1
+    },
+    {
+      "source_department": 22,
+      "target_department": 0,
+      "contacts": 3
+    },
+    {
+      "source_department": 22,
+      "target_department": 1,
+      "contacts": 4
+    },
+    {
+      "source_department": 22,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 22,
+      "target_department": 4,
+      "contacts": 24
+    },
+    {
+      "source_department": 22,
+      "target_department": 5,
+      "contacts": 1
+    },
+    {
+      "source_department": 22,
+      "target_department": 6,
+      "contacts": 2
+    },
+    {
+      "source_department": 22,
+      "target_department": 7,
+      "contacts": 3
+    },
+    {
+      "source_department": 22,
+      "target_department": 8,
+      "contacts": 12
+    },
+    {
+      "source_department": 22,
+      "target_department": 9,
+      "contacts": 5
+    },
+    {
+      "source_department": 22,
+      "target_department": 10,
+      "contacts": 24
+    },
+    {
+      "source_department": 22,
+      "target_department": 11,
+      "contacts": 5
+    },
+    {
+      "source_department": 22,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 22,
+      "target_department": 13,
+      "contacts": 18
+    },
+    {
+      "source_department": 22,
+      "target_department": 14,
+      "contacts": 11
+    },
+    {
+      "source_department": 22,
+      "target_department": 15,
+      "contacts": 5
+    },
+    {
+      "source_department": 22,
+      "target_department": 16,
+      "contacts": 3
+    },
+    {
+      "source_department": 22,
+      "target_department": 17,
+      "contacts": 6
+    },
+    {
+      "source_department": 22,
+      "target_department": 19,
+      "contacts": 7
+    },
+    {
+      "source_department": 22,
+      "target_department": 20,
+      "contacts": 32
+    },
+    {
+      "source_department": 22,
+      "target_department": 21,
+      "contacts": 154
+    },
+    {
+      "source_department": 22,
+      "target_department": 22,
+      "contacts": 118
+    },
+    {
+      "source_department": 22,
+      "target_department": 23,
+      "contacts": 5
+    },
+    {
+      "source_department": 22,
+      "target_department": 25,
+      "contacts": 15
+    },
+    {
+      "source_department": 22,
+      "target_department": 26,
+      "contacts": 10
+    },
+    {
+      "source_department": 22,
+      "target_department": 27,
+      "contacts": 2
+    },
+    {
+      "source_department": 22,
+      "target_department": 28,
+      "contacts": 43
+    },
+    {
+      "source_department": 22,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 22,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 22,
+      "target_department": 31,
+      "contacts": 1
+    },
+    {
+      "source_department": 22,
+      "target_department": 32,
+      "contacts": 11
+    },
+    {
+      "source_department": 22,
+      "target_department": 34,
+      "contacts": 8
+    },
+    {
+      "source_department": 22,
+      "target_department": 35,
+      "contacts": 10
+    },
+    {
+      "source_department": 22,
+      "target_department": 36,
+      "contacts": 26
+    },
+    {
+      "source_department": 22,
+      "target_department": 37,
+      "contacts": 5
+    },
+    {
+      "source_department": 22,
+      "target_department": 38,
+      "contacts": 2
+    },
+    {
+      "source_department": 22,
+      "target_department": 40,
+      "contacts": 1
+    },
+    {
+      "source_department": 23,
+      "target_department": 0,
+      "contacts": 7
+    },
+    {
+      "source_department": 23,
+      "target_department": 1,
+      "contacts": 46
+    },
+    {
+      "source_department": 23,
+      "target_department": 4,
+      "contacts": 14
+    },
+    {
+      "source_department": 23,
+      "target_department": 5,
+      "contacts": 1
+    },
+    {
+      "source_department": 23,
+      "target_department": 6,
+      "contacts": 2
+    },
+    {
+      "source_department": 23,
+      "target_department": 7,
+      "contacts": 10
+    },
+    {
+      "source_department": 23,
+      "target_department": 8,
+      "contacts": 4
+    },
+    {
+      "source_department": 23,
+      "target_department": 9,
+      "contacts": 11
+    },
+    {
+      "source_department": 23,
+      "target_department": 10,
+      "contacts": 7
+    },
+    {
+      "source_department": 23,
+      "target_department": 13,
+      "contacts": 4
+    },
+    {
+      "source_department": 23,
+      "target_department": 14,
+      "contacts": 12
+    },
+    {
+      "source_department": 23,
+      "target_department": 15,
+      "contacts": 10
+    },
+    {
+      "source_department": 23,
+      "target_department": 16,
+      "contacts": 3
+    },
+    {
+      "source_department": 23,
+      "target_department": 17,
+      "contacts": 8
+    },
+    {
+      "source_department": 23,
+      "target_department": 19,
+      "contacts": 4
+    },
+    {
+      "source_department": 23,
+      "target_department": 20,
+      "contacts": 1
+    },
+    {
+      "source_department": 23,
+      "target_department": 21,
+      "contacts": 1
+    },
+    {
+      "source_department": 23,
+      "target_department": 22,
+      "contacts": 6
+    },
+    {
+      "source_department": 23,
+      "target_department": 23,
+      "contacts": 19
+    },
+    {
+      "source_department": 23,
+      "target_department": 24,
+      "contacts": 2
+    },
+    {
+      "source_department": 23,
+      "target_department": 25,
+      "contacts": 5
+    },
+    {
+      "source_department": 23,
+      "target_department": 26,
+      "contacts": 16
+    },
+    {
+      "source_department": 23,
+      "target_department": 28,
+      "contacts": 2
+    },
+    {
+      "source_department": 23,
+      "target_department": 29,
+      "contacts": 3
+    },
+    {
+      "source_department": 23,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 23,
+      "target_department": 34,
+      "contacts": 28
+    },
+    {
+      "source_department": 23,
+      "target_department": 35,
+      "contacts": 21
+    },
+    {
+      "source_department": 23,
+      "target_department": 36,
+      "contacts": 63
+    },
+    {
+      "source_department": 23,
+      "target_department": 37,
+      "contacts": 5
+    },
+    {
+      "source_department": 23,
+      "target_department": 38,
+      "contacts": 16
+    },
+    {
+      "source_department": 23,
+      "target_department": 39,
+      "contacts": 1
+    },
+    {
+      "source_department": 23,
+      "target_department": 40,
+      "contacts": 1
+    },
+    {
+      "source_department": 24,
+      "target_department": 1,
+      "contacts": 3
+    },
+    {
+      "source_department": 24,
+      "target_department": 7,
+      "contacts": 1
+    },
+    {
+      "source_department": 24,
+      "target_department": 9,
+      "contacts": 2
+    },
+    {
+      "source_department": 24,
+      "target_department": 13,
+      "contacts": 2
+    },
+    {
+      "source_department": 24,
+      "target_department": 14,
+      "contacts": 1
+    },
+    {
+      "source_department": 24,
+      "target_department": 24,
+      "contacts": 2
+    },
+    {
+      "source_department": 24,
+      "target_department": 25,
+      "contacts": 1
+    },
+    {
+      "source_department": 24,
+      "target_department": 26,
+      "contacts": 1
+    },
+    {
+      "source_department": 24,
+      "target_department": 28,
+      "contacts": 1
+    },
+    {
+      "source_department": 24,
+      "target_department": 34,
+      "contacts": 5
+    },
+    {
+      "source_department": 24,
+      "target_department": 35,
+      "contacts": 8
+    },
+    {
+      "source_department": 24,
+      "target_department": 36,
+      "contacts": 15
+    },
+    {
+      "source_department": 24,
+      "target_department": 37,
+      "contacts": 4
+    },
+    {
+      "source_department": 24,
+      "target_department": 38,
+      "contacts": 3
+    },
+    {
+      "source_department": 25,
+      "target_department": 0,
+      "contacts": 20
+    },
+    {
+      "source_department": 25,
+      "target_department": 1,
+      "contacts": 20
+    },
+    {
+      "source_department": 25,
+      "target_department": 2,
+      "contacts": 3
+    },
+    {
+      "source_department": 25,
+      "target_department": 3,
+      "contacts": 4
+    },
+    {
+      "source_department": 25,
+      "target_department": 4,
+      "contacts": 55
+    },
+    {
+      "source_department": 25,
+      "target_department": 5,
+      "contacts": 12
+    },
+    {
+      "source_department": 25,
+      "target_department": 6,
+      "contacts": 2
+    },
+    {
+      "source_department": 25,
+      "target_department": 7,
+      "contacts": 17
+    },
+    {
+      "source_department": 25,
+      "target_department": 8,
+      "contacts": 7
+    },
+    {
+      "source_department": 25,
+      "target_department": 9,
+      "contacts": 11
+    },
+    {
+      "source_department": 25,
+      "target_department": 10,
+      "contacts": 14
+    },
+    {
+      "source_department": 25,
+      "target_department": 11,
+      "contacts": 5
+    },
+    {
+      "source_department": 25,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 25,
+      "target_department": 13,
+      "contacts": 19
+    },
+    {
+      "source_department": 25,
+      "target_department": 14,
+      "contacts": 18
+    },
+    {
+      "source_department": 25,
+      "target_department": 15,
+      "contacts": 13
+    },
+    {
+      "source_department": 25,
+      "target_department": 16,
+      "contacts": 12
+    },
+    {
+      "source_department": 25,
+      "target_department": 17,
+      "contacts": 10
+    },
+    {
+      "source_department": 25,
+      "target_department": 19,
+      "contacts": 14
+    },
+    {
+      "source_department": 25,
+      "target_department": 20,
+      "contacts": 11
+    },
+    {
+      "source_department": 25,
+      "target_department": 21,
+      "contacts": 47
+    },
+    {
+      "source_department": 25,
+      "target_department": 22,
+      "contacts": 21
+    },
+    {
+      "source_department": 25,
+      "target_department": 23,
+      "contacts": 5
+    },
+    {
+      "source_department": 25,
+      "target_department": 25,
+      "contacts": 30
+    },
+    {
+      "source_department": 25,
+      "target_department": 26,
+      "contacts": 2
+    },
+    {
+      "source_department": 25,
+      "target_department": 28,
+      "contacts": 10
+    },
+    {
+      "source_department": 25,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 25,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 25,
+      "target_department": 31,
+      "contacts": 1
+    },
+    {
+      "source_department": 25,
+      "target_department": 32,
+      "contacts": 4
+    },
+    {
+      "source_department": 25,
+      "target_department": 34,
+      "contacts": 11
+    },
+    {
+      "source_department": 25,
+      "target_department": 35,
+      "contacts": 1
+    },
+    {
+      "source_department": 25,
+      "target_department": 36,
+      "contacts": 10
+    },
+    {
+      "source_department": 25,
+      "target_department": 38,
+      "contacts": 13
+    },
+    {
+      "source_department": 25,
+      "target_department": 40,
+      "contacts": 2
+    },
+    {
+      "source_department": 26,
+      "target_department": 0,
+      "contacts": 30
+    },
+    {
+      "source_department": 26,
+      "target_department": 1,
+      "contacts": 15
+    },
+    {
+      "source_department": 26,
+      "target_department": 2,
+      "contacts": 4
+    },
+    {
+      "source_department": 26,
+      "target_department": 3,
+      "contacts": 14
+    },
+    {
+      "source_department": 26,
+      "target_department": 4,
+      "contacts": 53
+    },
+    {
+      "source_department": 26,
+      "target_department": 5,
+      "contacts": 11
+    },
+    {
+      "source_department": 26,
+      "target_department": 6,
+      "contacts": 3
+    },
+    {
+      "source_department": 26,
+      "target_department": 7,
+      "contacts": 12
+    },
+    {
+      "source_department": 26,
+      "target_department": 8,
+      "contacts": 13
+    },
+    {
+      "source_department": 26,
+      "target_department": 9,
+      "contacts": 23
+    },
+    {
+      "source_department": 26,
+      "target_department": 10,
+      "contacts": 21
+    },
+    {
+      "source_department": 26,
+      "target_department": 11,
+      "contacts": 38
+    },
+    {
+      "source_department": 26,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 26,
+      "target_department": 13,
+      "contacts": 20
+    },
+    {
+      "source_department": 26,
+      "target_department": 14,
+      "contacts": 24
+    },
+    {
+      "source_department": 26,
+      "target_department": 15,
+      "contacts": 35
+    },
+    {
+      "source_department": 26,
+      "target_department": 16,
+      "contacts": 6
+    },
+    {
+      "source_department": 26,
+      "target_department": 17,
+      "contacts": 21
+    },
+    {
+      "source_department": 26,
+      "target_department": 18,
+      "contacts": 1
+    },
+    {
+      "source_department": 26,
+      "target_department": 19,
+      "contacts": 21
+    },
+    {
+      "source_department": 26,
+      "target_department": 20,
+      "contacts": 6
+    },
+    {
+      "source_department": 26,
+      "target_department": 21,
+      "contacts": 25
+    },
+    {
+      "source_department": 26,
+      "target_department": 22,
+      "contacts": 13
+    },
+    {
+      "source_department": 26,
+      "target_department": 23,
+      "contacts": 16
+    },
+    {
+      "source_department": 26,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 26,
+      "target_department": 25,
+      "contacts": 3
+    },
+    {
+      "source_department": 26,
+      "target_department": 26,
+      "contacts": 32
+    },
+    {
+      "source_department": 26,
+      "target_department": 28,
+      "contacts": 3
+    },
+    {
+      "source_department": 26,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 26,
+      "target_department": 31,
+      "contacts": 2
+    },
+    {
+      "source_department": 26,
+      "target_department": 32,
+      "contacts": 2
+    },
+    {
+      "source_department": 26,
+      "target_department": 34,
+      "contacts": 5
+    },
+    {
+      "source_department": 26,
+      "target_department": 35,
+      "contacts": 4
+    },
+    {
+      "source_department": 26,
+      "target_department": 36,
+      "contacts": 12
+    },
+    {
+      "source_department": 26,
+      "target_department": 37,
+      "contacts": 3
+    },
+    {
+      "source_department": 26,
+      "target_department": 38,
+      "contacts": 5
+    },
+    {
+      "source_department": 26,
+      "target_department": 39,
+      "contacts": 2
+    },
+    {
+      "source_department": 26,
+      "target_department": 40,
+      "contacts": 2
+    },
+    {
+      "source_department": 27,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 27,
+      "target_department": 4,
+      "contacts": 5
+    },
+    {
+      "source_department": 27,
+      "target_department": 5,
+      "contacts": 3
+    },
+    {
+      "source_department": 27,
+      "target_department": 6,
+      "contacts": 3
+    },
+    {
+      "source_department": 27,
+      "target_department": 7,
+      "contacts": 2
+    },
+    {
+      "source_department": 27,
+      "target_department": 8,
+      "contacts": 8
+    },
+    {
+      "source_department": 27,
+      "target_department": 10,
+      "contacts": 6
+    },
+    {
+      "source_department": 27,
+      "target_department": 11,
+      "contacts": 1
+    },
+    {
+      "source_department": 27,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 27,
+      "target_department": 13,
+      "contacts": 3
+    },
+    {
+      "source_department": 27,
+      "target_department": 14,
+      "contacts": 5
+    },
+    {
+      "source_department": 27,
+      "target_department": 15,
+      "contacts": 4
+    },
+    {
+      "source_department": 27,
+      "target_department": 16,
+      "contacts": 2
+    },
+    {
+      "source_department": 27,
+      "target_department": 17,
+      "contacts": 1
+    },
+    {
+      "source_department": 27,
+      "target_department": 19,
+      "contacts": 1
+    },
+    {
+      "source_department": 27,
+      "target_department": 20,
+      "contacts": 1
+    },
+    {
+      "source_department": 27,
+      "target_department": 21,
+      "contacts": 4
+    },
+    {
+      "source_department": 27,
+      "target_department": 22,
+      "contacts": 2
+    },
+    {
+      "source_department": 27,
+      "target_department": 26,
+      "contacts": 2
+    },
+    {
+      "source_department": 27,
+      "target_department": 27,
+      "contacts": 2
+    },
+    {
+      "source_department": 27,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 27,
+      "target_department": 34,
+      "contacts": 9
+    },
+    {
+      "source_department": 27,
+      "target_department": 35,
+      "contacts": 9
+    },
+    {
+      "source_department": 27,
+      "target_department": 36,
+      "contacts": 41
+    },
+    {
+      "source_department": 27,
+      "target_department": 37,
+      "contacts": 6
+    },
+    {
+      "source_department": 27,
+      "target_department": 38,
+      "contacts": 5
+    },
+    {
+      "source_department": 28,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 28,
+      "target_department": 1,
+      "contacts": 4
+    },
+    {
+      "source_department": 28,
+      "target_department": 4,
+      "contacts": 5
+    },
+    {
+      "source_department": 28,
+      "target_department": 6,
+      "contacts": 1
+    },
+    {
+      "source_department": 28,
+      "target_department": 8,
+      "contacts": 2
+    },
+    {
+      "source_department": 28,
+      "target_department": 9,
+      "contacts": 3
+    },
+    {
+      "source_department": 28,
+      "target_department": 10,
+      "contacts": 6
+    },
+    {
+      "source_department": 28,
+      "target_department": 11,
+      "contacts": 1
+    },
+    {
+      "source_department": 28,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 28,
+      "target_department": 13,
+      "contacts": 8
+    },
+    {
+      "source_department": 28,
+      "target_department": 14,
+      "contacts": 5
+    },
+    {
+      "source_department": 28,
+      "target_department": 16,
+      "contacts": 4
+    },
+    {
+      "source_department": 28,
+      "target_department": 17,
+      "contacts": 6
+    },
+    {
+      "source_department": 28,
+      "target_department": 19,
+      "contacts": 13
+    },
+    {
+      "source_department": 28,
+      "target_department": 20,
+      "contacts": 12
+    },
+    {
+      "source_department": 28,
+      "target_department": 21,
+      "contacts": 42
+    },
+    {
+      "source_department": 28,
+      "target_department": 22,
+      "contacts": 56
+    },
+    {
+      "source_department": 28,
+      "target_department": 23,
+      "contacts": 1
+    },
+    {
+      "source_department": 28,
+      "target_department": 24,
+      "contacts": 5
+    },
+    {
+      "source_department": 28,
+      "target_department": 25,
+      "contacts": 8
+    },
+    {
+      "source_department": 28,
+      "target_department": 26,
+      "contacts": 3
+    },
+    {
+      "source_department": 28,
+      "target_department": 28,
+      "contacts": 17
+    },
+    {
+      "source_department": 28,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 28,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 28,
+      "target_department": 32,
+      "contacts": 5
+    },
+    {
+      "source_department": 28,
+      "target_department": 34,
+      "contacts": 8
+    },
+    {
+      "source_department": 28,
+      "target_department": 35,
+      "contacts": 5
+    },
+    {
+      "source_department": 28,
+      "target_department": 36,
+      "contacts": 28
+    },
+    {
+      "source_department": 28,
+      "target_department": 37,
+      "contacts": 4
+    },
+    {
+      "source_department": 28,
+      "target_department": 38,
+      "contacts": 3
+    },
+    {
+      "source_department": 29,
+      "target_department": 1,
+      "contacts": 2
+    },
+    {
+      "source_department": 29,
+      "target_department": 2,
+      "contacts": 2
+    },
+    {
+      "source_department": 29,
+      "target_department": 4,
+      "contacts": 3
+    },
+    {
+      "source_department": 29,
+      "target_department": 5,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 6,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 7,
+      "contacts": 2
+    },
+    {
+      "source_department": 29,
+      "target_department": 8,
+      "contacts": 9
+    },
+    {
+      "source_department": 29,
+      "target_department": 9,
+      "contacts": 3
+    },
+    {
+      "source_department": 29,
+      "target_department": 10,
+      "contacts": 2
+    },
+    {
+      "source_department": 29,
+      "target_department": 11,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 13,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 15,
+      "contacts": 20
+    },
+    {
+      "source_department": 29,
+      "target_department": 19,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 20,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 21,
+      "contacts": 5
+    },
+    {
+      "source_department": 29,
+      "target_department": 22,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 23,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 25,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 26,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 28,
+      "contacts": 2
+    },
+    {
+      "source_department": 29,
+      "target_department": 29,
+      "contacts": 3
+    },
+    {
+      "source_department": 29,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 34,
+      "contacts": 3
+    },
+    {
+      "source_department": 29,
+      "target_department": 36,
+      "contacts": 7
+    },
+    {
+      "source_department": 29,
+      "target_department": 37,
+      "contacts": 1
+    },
+    {
+      "source_department": 29,
+      "target_department": 38,
+      "contacts": 2
+    },
+    {
+      "source_department": 30,
+      "target_department": 1,
+      "contacts": 1
+    },
+    {
+      "source_department": 30,
+      "target_department": 4,
+      "contacts": 2
+    },
+    {
+      "source_department": 30,
+      "target_department": 9,
+      "contacts": 2
+    },
+    {
+      "source_department": 30,
+      "target_department": 14,
+      "contacts": 2
+    },
+    {
+      "source_department": 30,
+      "target_department": 17,
+      "contacts": 1
+    },
+    {
+      "source_department": 30,
+      "target_department": 21,
+      "contacts": 1
+    },
+    {
+      "source_department": 30,
+      "target_department": 22,
+      "contacts": 1
+    },
+    {
+      "source_department": 30,
+      "target_department": 25,
+      "contacts": 1
+    },
+    {
+      "source_department": 30,
+      "target_department": 28,
+      "contacts": 1
+    },
+    {
+      "source_department": 30,
+      "target_department": 30,
+      "contacts": 3
+    },
+    {
+      "source_department": 30,
+      "target_department": 34,
+      "contacts": 2
+    },
+    {
+      "source_department": 30,
+      "target_department": 36,
+      "contacts": 1
+    },
+    {
+      "source_department": 30,
+      "target_department": 38,
+      "contacts": 1
+    },
+    {
+      "source_department": 31,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 31,
+      "target_department": 1,
+      "contacts": 28
+    },
+    {
+      "source_department": 31,
+      "target_department": 4,
+      "contacts": 2
+    },
+    {
+      "source_department": 31,
+      "target_department": 6,
+      "contacts": 2
+    },
+    {
+      "source_department": 31,
+      "target_department": 7,
+      "contacts": 3
+    },
+    {
+      "source_department": 31,
+      "target_department": 8,
+      "contacts": 3
+    },
+    {
+      "source_department": 31,
+      "target_department": 9,
+      "contacts": 5
+    },
+    {
+      "source_department": 31,
+      "target_department": 10,
+      "contacts": 6
+    },
+    {
+      "source_department": 31,
+      "target_department": 11,
+      "contacts": 4
+    },
+    {
+      "source_department": 31,
+      "target_department": 13,
+      "contacts": 3
+    },
+    {
+      "source_department": 31,
+      "target_department": 14,
+      "contacts": 9
+    },
+    {
+      "source_department": 31,
+      "target_department": 15,
+      "contacts": 7
+    },
+    {
+      "source_department": 31,
+      "target_department": 19,
+      "contacts": 2
+    },
+    {
+      "source_department": 31,
+      "target_department": 22,
+      "contacts": 1
+    },
+    {
+      "source_department": 31,
+      "target_department": 25,
+      "contacts": 1
+    },
+    {
+      "source_department": 31,
+      "target_department": 29,
+      "contacts": 3
+    },
+    {
+      "source_department": 31,
+      "target_department": 34,
+      "contacts": 9
+    },
+    {
+      "source_department": 31,
+      "target_department": 35,
+      "contacts": 4
+    },
+    {
+      "source_department": 31,
+      "target_department": 36,
+      "contacts": 16
+    },
+    {
+      "source_department": 31,
+      "target_department": 37,
+      "contacts": 4
+    },
+    {
+      "source_department": 31,
+      "target_department": 38,
+      "contacts": 4
+    },
+    {
+      "source_department": 32,
+      "target_department": 0,
+      "contacts": 6
+    },
+    {
+      "source_department": 32,
+      "target_department": 1,
+      "contacts": 2
+    },
+    {
+      "source_department": 32,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 32,
+      "target_department": 4,
+      "contacts": 9
+    },
+    {
+      "source_department": 32,
+      "target_department": 5,
+      "contacts": 1
+    },
+    {
+      "source_department": 32,
+      "target_department": 7,
+      "contacts": 6
+    },
+    {
+      "source_department": 32,
+      "target_department": 8,
+      "contacts": 2
+    },
+    {
+      "source_department": 32,
+      "target_department": 9,
+      "contacts": 9
+    },
+    {
+      "source_department": 32,
+      "target_department": 10,
+      "contacts": 7
+    },
+    {
+      "source_department": 32,
+      "target_department": 11,
+      "contacts": 2
+    },
+    {
+      "source_department": 32,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 32,
+      "target_department": 13,
+      "contacts": 3
+    },
+    {
+      "source_department": 32,
+      "target_department": 14,
+      "contacts": 27
+    },
+    {
+      "source_department": 32,
+      "target_department": 15,
+      "contacts": 15
+    },
+    {
+      "source_department": 32,
+      "target_department": 16,
+      "contacts": 1
+    },
+    {
+      "source_department": 32,
+      "target_department": 17,
+      "contacts": 20
+    },
+    {
+      "source_department": 32,
+      "target_department": 19,
+      "contacts": 8
+    },
+    {
+      "source_department": 32,
+      "target_department": 20,
+      "contacts": 10
+    },
+    {
+      "source_department": 32,
+      "target_department": 21,
+      "contacts": 83
+    },
+    {
+      "source_department": 32,
+      "target_department": 22,
+      "contacts": 14
+    },
+    {
+      "source_department": 32,
+      "target_department": 23,
+      "contacts": 2
+    },
+    {
+      "source_department": 32,
+      "target_department": 25,
+      "contacts": 3
+    },
+    {
+      "source_department": 32,
+      "target_department": 26,
+      "contacts": 1
+    },
+    {
+      "source_department": 32,
+      "target_department": 28,
+      "contacts": 6
+    },
+    {
+      "source_department": 32,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 32,
+      "target_department": 32,
+      "contacts": 25
+    },
+    {
+      "source_department": 32,
+      "target_department": 34,
+      "contacts": 10
+    },
+    {
+      "source_department": 32,
+      "target_department": 35,
+      "contacts": 2
+    },
+    {
+      "source_department": 32,
+      "target_department": 36,
+      "contacts": 26
+    },
+    {
+      "source_department": 32,
+      "target_department": 37,
+      "contacts": 5
+    },
+    {
+      "source_department": 32,
+      "target_department": 38,
+      "contacts": 2
+    },
+    {
+      "source_department": 32,
+      "target_department": 40,
+      "contacts": 2
+    },
+    {
+      "source_department": 34,
+      "target_department": 0,
+      "contacts": 16
+    },
+    {
+      "source_department": 34,
+      "target_department": 1,
+      "contacts": 36
+    },
+    {
+      "source_department": 34,
+      "target_department": 2,
+      "contacts": 3
+    },
+    {
+      "source_department": 34,
+      "target_department": 3,
+      "contacts": 8
+    },
+    {
+      "source_department": 34,
+      "target_department": 4,
+      "contacts": 78
+    },
+    {
+      "source_department": 34,
+      "target_department": 5,
+      "contacts": 22
+    },
+    {
+      "source_department": 34,
+      "target_department": 6,
+      "contacts": 26
+    },
+    {
+      "source_department": 34,
+      "target_department": 7,
+      "contacts": 16
+    },
+    {
+      "source_department": 34,
+      "target_department": 8,
+      "contacts": 18
+    },
+    {
+      "source_department": 34,
+      "target_department": 9,
+      "contacts": 14
+    },
+    {
+      "source_department": 34,
+      "target_department": 10,
+      "contacts": 26
+    },
+    {
+      "source_department": 34,
+      "target_department": 11,
+      "contacts": 13
+    },
+    {
+      "source_department": 34,
+      "target_department": 12,
+      "contacts": 5
+    },
+    {
+      "source_department": 34,
+      "target_department": 13,
+      "contacts": 27
+    },
+    {
+      "source_department": 34,
+      "target_department": 14,
+      "contacts": 43
+    },
+    {
+      "source_department": 34,
+      "target_department": 15,
+      "contacts": 55
+    },
+    {
+      "source_department": 34,
+      "target_department": 16,
+      "contacts": 18
+    },
+    {
+      "source_department": 34,
+      "target_department": 17,
+      "contacts": 19
+    },
+    {
+      "source_department": 34,
+      "target_department": 19,
+      "contacts": 30
+    },
+    {
+      "source_department": 34,
+      "target_department": 20,
+      "contacts": 13
+    },
+    {
+      "source_department": 34,
+      "target_department": 21,
+      "contacts": 22
+    },
+    {
+      "source_department": 34,
+      "target_department": 22,
+      "contacts": 11
+    },
+    {
+      "source_department": 34,
+      "target_department": 23,
+      "contacts": 23
+    },
+    {
+      "source_department": 34,
+      "target_department": 24,
+      "contacts": 5
+    },
+    {
+      "source_department": 34,
+      "target_department": 25,
+      "contacts": 10
+    },
+    {
+      "source_department": 34,
+      "target_department": 26,
+      "contacts": 7
+    },
+    {
+      "source_department": 34,
+      "target_department": 27,
+      "contacts": 7
+    },
+    {
+      "source_department": 34,
+      "target_department": 28,
+      "contacts": 8
+    },
+    {
+      "source_department": 34,
+      "target_department": 29,
+      "contacts": 6
+    },
+    {
+      "source_department": 34,
+      "target_department": 30,
+      "contacts": 3
+    },
+    {
+      "source_department": 34,
+      "target_department": 31,
+      "contacts": 6
+    },
+    {
+      "source_department": 34,
+      "target_department": 32,
+      "contacts": 8
+    },
+    {
+      "source_department": 34,
+      "target_department": 34,
+      "contacts": 43
+    },
+    {
+      "source_department": 34,
+      "target_department": 35,
+      "contacts": 37
+    },
+    {
+      "source_department": 34,
+      "target_department": 36,
+      "contacts": 53
+    },
+    {
+      "source_department": 34,
+      "target_department": 37,
+      "contacts": 22
+    },
+    {
+      "source_department": 34,
+      "target_department": 38,
+      "contacts": 24
+    },
+    {
+      "source_department": 34,
+      "target_department": 39,
+      "contacts": 2
+    },
+    {
+      "source_department": 34,
+      "target_department": 40,
+      "contacts": 5
+    },
+    {
+      "source_department": 34,
+      "target_department": 41,
+      "contacts": 1
+    },
+    {
+      "source_department": 35,
+      "target_department": 0,
+      "contacts": 15
+    },
+    {
+      "source_department": 35,
+      "target_department": 1,
+      "contacts": 26
+    },
+    {
+      "source_department": 35,
+      "target_department": 2,
+      "contacts": 3
+    },
+    {
+      "source_department": 35,
+      "target_department": 3,
+      "contacts": 4
+    },
+    {
+      "source_department": 35,
+      "target_department": 4,
+      "contacts": 42
+    },
+    {
+      "source_department": 35,
+      "target_department": 5,
+      "contacts": 11
+    },
+    {
+      "source_department": 35,
+      "target_department": 6,
+      "contacts": 7
+    },
+    {
+      "source_department": 35,
+      "target_department": 7,
+      "contacts": 17
+    },
+    {
+      "source_department": 35,
+      "target_department": 8,
+      "contacts": 4
+    },
+    {
+      "source_department": 35,
+      "target_department": 9,
+      "contacts": 14
+    },
+    {
+      "source_department": 35,
+      "target_department": 10,
+      "contacts": 15
+    },
+    {
+      "source_department": 35,
+      "target_department": 11,
+      "contacts": 12
+    },
+    {
+      "source_department": 35,
+      "target_department": 12,
+      "contacts": 5
+    },
+    {
+      "source_department": 35,
+      "target_department": 13,
+      "contacts": 14
+    },
+    {
+      "source_department": 35,
+      "target_department": 14,
+      "contacts": 43
+    },
+    {
+      "source_department": 35,
+      "target_department": 15,
+      "contacts": 41
+    },
+    {
+      "source_department": 35,
+      "target_department": 16,
+      "contacts": 9
+    },
+    {
+      "source_department": 35,
+      "target_department": 17,
+      "contacts": 20
+    },
+    {
+      "source_department": 35,
+      "target_department": 19,
+      "contacts": 23
+    },
+    {
+      "source_department": 35,
+      "target_department": 20,
+      "contacts": 11
+    },
+    {
+      "source_department": 35,
+      "target_department": 21,
+      "contacts": 20
+    },
+    {
+      "source_department": 35,
+      "target_department": 22,
+      "contacts": 10
+    },
+    {
+      "source_department": 35,
+      "target_department": 23,
+      "contacts": 19
+    },
+    {
+      "source_department": 35,
+      "target_department": 24,
+      "contacts": 3
+    },
+    {
+      "source_department": 35,
+      "target_department": 25,
+      "contacts": 1
+    },
+    {
+      "source_department": 35,
+      "target_department": 26,
+      "contacts": 2
+    },
+    {
+      "source_department": 35,
+      "target_department": 27,
+      "contacts": 7
+    },
+    {
+      "source_department": 35,
+      "target_department": 28,
+      "contacts": 5
+    },
+    {
+      "source_department": 35,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 35,
+      "target_department": 30,
+      "contacts": 3
+    },
+    {
+      "source_department": 35,
+      "target_department": 31,
+      "contacts": 1
+    },
+    {
+      "source_department": 35,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 35,
+      "target_department": 34,
+      "contacts": 30
+    },
+    {
+      "source_department": 35,
+      "target_department": 35,
+      "contacts": 60
+    },
+    {
+      "source_department": 35,
+      "target_department": 36,
+      "contacts": 29
+    },
+    {
+      "source_department": 35,
+      "target_department": 37,
+      "contacts": 6
+    },
+    {
+      "source_department": 35,
+      "target_department": 38,
+      "contacts": 19
+    },
+    {
+      "source_department": 35,
+      "target_department": 39,
+      "contacts": 2
+    },
+    {
+      "source_department": 35,
+      "target_department": 40,
+      "contacts": 7
+    },
+    {
+      "source_department": 36,
+      "target_department": 0,
+      "contacts": 65
+    },
+    {
+      "source_department": 36,
+      "target_department": 1,
+      "contacts": 128
+    },
+    {
+      "source_department": 36,
+      "target_department": 2,
+      "contacts": 23
+    },
+    {
+      "source_department": 36,
+      "target_department": 3,
+      "contacts": 39
+    },
+    {
+      "source_department": 36,
+      "target_department": 4,
+      "contacts": 229
+    },
+    {
+      "source_department": 36,
+      "target_department": 5,
+      "contacts": 47
+    },
+    {
+      "source_department": 36,
+      "target_department": 6,
+      "contacts": 50
+    },
+    {
+      "source_department": 36,
+      "target_department": 7,
+      "contacts": 100
+    },
+    {
+      "source_department": 36,
+      "target_department": 8,
+      "contacts": 55
+    },
+    {
+      "source_department": 36,
+      "target_department": 9,
+      "contacts": 49
+    },
+    {
+      "source_department": 36,
+      "target_department": 10,
+      "contacts": 90
+    },
+    {
+      "source_department": 36,
+      "target_department": 11,
+      "contacts": 66
+    },
+    {
+      "source_department": 36,
+      "target_department": 12,
+      "contacts": 13
+    },
+    {
+      "source_department": 36,
+      "target_department": 13,
+      "contacts": 66
+    },
+    {
+      "source_department": 36,
+      "target_department": 14,
+      "contacts": 136
+    },
+    {
+      "source_department": 36,
+      "target_department": 15,
+      "contacts": 151
+    },
+    {
+      "source_department": 36,
+      "target_department": 16,
+      "contacts": 59
+    },
+    {
+      "source_department": 36,
+      "target_department": 17,
+      "contacts": 57
+    },
+    {
+      "source_department": 36,
+      "target_department": 18,
+      "contacts": 2
+    },
+    {
+      "source_department": 36,
+      "target_department": 19,
+      "contacts": 81
+    },
+    {
+      "source_department": 36,
+      "target_department": 20,
+      "contacts": 34
+    },
+    {
+      "source_department": 36,
+      "target_department": 21,
+      "contacts": 92
+    },
+    {
+      "source_department": 36,
+      "target_department": 22,
+      "contacts": 33
+    },
+    {
+      "source_department": 36,
+      "target_department": 23,
+      "contacts": 67
+    },
+    {
+      "source_department": 36,
+      "target_department": 24,
+      "contacts": 14
+    },
+    {
+      "source_department": 36,
+      "target_department": 25,
+      "contacts": 13
+    },
+    {
+      "source_department": 36,
+      "target_department": 26,
+      "contacts": 14
+    },
+    {
+      "source_department": 36,
+      "target_department": 27,
+      "contacts": 41
+    },
+    {
+      "source_department": 36,
+      "target_department": 28,
+      "contacts": 27
+    },
+    {
+      "source_department": 36,
+      "target_department": 29,
+      "contacts": 9
+    },
+    {
+      "source_department": 36,
+      "target_department": 30,
+      "contacts": 2
+    },
+    {
+      "source_department": 36,
+      "target_department": 31,
+      "contacts": 18
+    },
+    {
+      "source_department": 36,
+      "target_department": 32,
+      "contacts": 26
+    },
+    {
+      "source_department": 36,
+      "target_department": 34,
+      "contacts": 54
+    },
+    {
+      "source_department": 36,
+      "target_department": 35,
+      "contacts": 38
+    },
+    {
+      "source_department": 36,
+      "target_department": 36,
+      "contacts": 208
+    },
+    {
+      "source_department": 36,
+      "target_department": 37,
+      "contacts": 56
+    },
+    {
+      "source_department": 36,
+      "target_department": 38,
+      "contacts": 42
+    },
+    {
+      "source_department": 36,
+      "target_department": 39,
+      "contacts": 6
+    },
+    {
+      "source_department": 36,
+      "target_department": 40,
+      "contacts": 16
+    },
+    {
+      "source_department": 36,
+      "target_department": 41,
+      "contacts": 2
+    },
+    {
+      "source_department": 37,
+      "target_department": 0,
+      "contacts": 4
+    },
+    {
+      "source_department": 37,
+      "target_department": 1,
+      "contacts": 7
+    },
+    {
+      "source_department": 37,
+      "target_department": 2,
+      "contacts": 5
+    },
+    {
+      "source_department": 37,
+      "target_department": 3,
+      "contacts": 3
+    },
+    {
+      "source_department": 37,
+      "target_department": 4,
+      "contacts": 19
+    },
+    {
+      "source_department": 37,
+      "target_department": 5,
+      "contacts": 2
+    },
+    {
+      "source_department": 37,
+      "target_department": 6,
+      "contacts": 3
+    },
+    {
+      "source_department": 37,
+      "target_department": 7,
+      "contacts": 13
+    },
+    {
+      "source_department": 37,
+      "target_department": 8,
+      "contacts": 6
+    },
+    {
+      "source_department": 37,
+      "target_department": 9,
+      "contacts": 5
+    },
+    {
+      "source_department": 37,
+      "target_department": 10,
+      "contacts": 16
+    },
+    {
+      "source_department": 37,
+      "target_department": 11,
+      "contacts": 6
+    },
+    {
+      "source_department": 37,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 37,
+      "target_department": 13,
+      "contacts": 6
+    },
+    {
+      "source_department": 37,
+      "target_department": 14,
+      "contacts": 12
+    },
+    {
+      "source_department": 37,
+      "target_department": 15,
+      "contacts": 14
+    },
+    {
+      "source_department": 37,
+      "target_department": 16,
+      "contacts": 9
+    },
+    {
+      "source_department": 37,
+      "target_department": 17,
+      "contacts": 5
+    },
+    {
+      "source_department": 37,
+      "target_department": 19,
+      "contacts": 9
+    },
+    {
+      "source_department": 37,
+      "target_department": 20,
+      "contacts": 2
+    },
+    {
+      "source_department": 37,
+      "target_department": 21,
+      "contacts": 15
+    },
+    {
+      "source_department": 37,
+      "target_department": 22,
+      "contacts": 1
+    },
+    {
+      "source_department": 37,
+      "target_department": 23,
+      "contacts": 3
+    },
+    {
+      "source_department": 37,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 37,
+      "target_department": 26,
+      "contacts": 3
+    },
+    {
+      "source_department": 37,
+      "target_department": 27,
+      "contacts": 3
+    },
+    {
+      "source_department": 37,
+      "target_department": 28,
+      "contacts": 3
+    },
+    {
+      "source_department": 37,
+      "target_department": 29,
+      "contacts": 1
+    },
+    {
+      "source_department": 37,
+      "target_department": 31,
+      "contacts": 4
+    },
+    {
+      "source_department": 37,
+      "target_department": 32,
+      "contacts": 1
+    },
+    {
+      "source_department": 37,
+      "target_department": 34,
+      "contacts": 13
+    },
+    {
+      "source_department": 37,
+      "target_department": 35,
+      "contacts": 7
+    },
+    {
+      "source_department": 37,
+      "target_department": 36,
+      "contacts": 55
+    },
+    {
+      "source_department": 37,
+      "target_department": 37,
+      "contacts": 99
+    },
+    {
+      "source_department": 37,
+      "target_department": 38,
+      "contacts": 2
+    },
+    {
+      "source_department": 37,
+      "target_department": 39,
+      "contacts": 2
+    },
+    {
+      "source_department": 37,
+      "target_department": 40,
+      "contacts": 10
+    },
+    {
+      "source_department": 37,
+      "target_department": 41,
+      "contacts": 1
+    },
+    {
+      "source_department": 38,
+      "target_department": 0,
+      "contacts": 1
+    },
+    {
+      "source_department": 38,
+      "target_department": 1,
+      "contacts": 27
+    },
+    {
+      "source_department": 38,
+      "target_department": 2,
+      "contacts": 6
+    },
+    {
+      "source_department": 38,
+      "target_department": 3,
+      "contacts": 4
+    },
+    {
+      "source_department": 38,
+      "target_department": 4,
+      "contacts": 19
+    },
+    {
+      "source_department": 38,
+      "target_department": 5,
+      "contacts": 5
+    },
+    {
+      "source_department": 38,
+      "target_department": 6,
+      "contacts": 11
+    },
+    {
+      "source_department": 38,
+      "target_department": 7,
+      "contacts": 3
+    },
+    {
+      "source_department": 38,
+      "target_department": 8,
+      "contacts": 19
+    },
+    {
+      "source_department": 38,
+      "target_department": 9,
+      "contacts": 27
+    },
+    {
+      "source_department": 38,
+      "target_department": 10,
+      "contacts": 11
+    },
+    {
+      "source_department": 38,
+      "target_department": 11,
+      "contacts": 4
+    },
+    {
+      "source_department": 38,
+      "target_department": 13,
+      "contacts": 12
+    },
+    {
+      "source_department": 38,
+      "target_department": 14,
+      "contacts": 23
+    },
+    {
+      "source_department": 38,
+      "target_department": 15,
+      "contacts": 31
+    },
+    {
+      "source_department": 38,
+      "target_department": 16,
+      "contacts": 22
+    },
+    {
+      "source_department": 38,
+      "target_department": 17,
+      "contacts": 14
+    },
+    {
+      "source_department": 38,
+      "target_department": 19,
+      "contacts": 10
+    },
+    {
+      "source_department": 38,
+      "target_department": 20,
+      "contacts": 6
+    },
+    {
+      "source_department": 38,
+      "target_department": 21,
+      "contacts": 15
+    },
+    {
+      "source_department": 38,
+      "target_department": 22,
+      "contacts": 8
+    },
+    {
+      "source_department": 38,
+      "target_department": 23,
+      "contacts": 12
+    },
+    {
+      "source_department": 38,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 38,
+      "target_department": 25,
+      "contacts": 10
+    },
+    {
+      "source_department": 38,
+      "target_department": 26,
+      "contacts": 4
+    },
+    {
+      "source_department": 38,
+      "target_department": 27,
+      "contacts": 6
+    },
+    {
+      "source_department": 38,
+      "target_department": 28,
+      "contacts": 3
+    },
+    {
+      "source_department": 38,
+      "target_department": 29,
+      "contacts": 2
+    },
+    {
+      "source_department": 38,
+      "target_department": 30,
+      "contacts": 2
+    },
+    {
+      "source_department": 38,
+      "target_department": 31,
+      "contacts": 1
+    },
+    {
+      "source_department": 38,
+      "target_department": 32,
+      "contacts": 3
+    },
+    {
+      "source_department": 38,
+      "target_department": 34,
+      "contacts": 22
+    },
+    {
+      "source_department": 38,
+      "target_department": 35,
+      "contacts": 14
+    },
+    {
+      "source_department": 38,
+      "target_department": 36,
+      "contacts": 42
+    },
+    {
+      "source_department": 38,
+      "target_department": 37,
+      "contacts": 3
+    },
+    {
+      "source_department": 38,
+      "target_department": 38,
+      "contacts": 50
+    },
+    {
+      "source_department": 38,
+      "target_department": 39,
+      "contacts": 4
+    },
+    {
+      "source_department": 38,
+      "target_department": 41,
+      "contacts": 1
+    },
+    {
+      "source_department": 39,
+      "target_department": 1,
+      "contacts": 30
+    },
+    {
+      "source_department": 39,
+      "target_department": 2,
+      "contacts": 3
+    },
+    {
+      "source_department": 39,
+      "target_department": 4,
+      "contacts": 3
+    },
+    {
+      "source_department": 39,
+      "target_department": 6,
+      "contacts": 2
+    },
+    {
+      "source_department": 39,
+      "target_department": 7,
+      "contacts": 3
+    },
+    {
+      "source_department": 39,
+      "target_department": 8,
+      "contacts": 2
+    },
+    {
+      "source_department": 39,
+      "target_department": 9,
+      "contacts": 1
+    },
+    {
+      "source_department": 39,
+      "target_department": 11,
+      "contacts": 1
+    },
+    {
+      "source_department": 39,
+      "target_department": 14,
+      "contacts": 7
+    },
+    {
+      "source_department": 39,
+      "target_department": 15,
+      "contacts": 1
+    },
+    {
+      "source_department": 39,
+      "target_department": 23,
+      "contacts": 1
+    },
+    {
+      "source_department": 39,
+      "target_department": 24,
+      "contacts": 1
+    },
+    {
+      "source_department": 39,
+      "target_department": 26,
+      "contacts": 2
+    },
+    {
+      "source_department": 39,
+      "target_department": 34,
+      "contacts": 2
+    },
+    {
+      "source_department": 39,
+      "target_department": 35,
+      "contacts": 2
+    },
+    {
+      "source_department": 39,
+      "target_department": 36,
+      "contacts": 6
+    },
+    {
+      "source_department": 39,
+      "target_department": 37,
+      "contacts": 1
+    },
+    {
+      "source_department": 39,
+      "target_department": 38,
+      "contacts": 4
+    },
+    {
+      "source_department": 39,
+      "target_department": 39,
+      "contacts": 1
+    },
+    {
+      "source_department": 40,
+      "target_department": 0,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 1,
+      "contacts": 5
+    },
+    {
+      "source_department": 40,
+      "target_department": 2,
+      "contacts": 1
+    },
+    {
+      "source_department": 40,
+      "target_department": 3,
+      "contacts": 4
+    },
+    {
+      "source_department": 40,
+      "target_department": 4,
+      "contacts": 8
+    },
+    {
+      "source_department": 40,
+      "target_department": 5,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 6,
+      "contacts": 5
+    },
+    {
+      "source_department": 40,
+      "target_department": 7,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 8,
+      "contacts": 1
+    },
+    {
+      "source_department": 40,
+      "target_department": 9,
+      "contacts": 1
+    },
+    {
+      "source_department": 40,
+      "target_department": 10,
+      "contacts": 4
+    },
+    {
+      "source_department": 40,
+      "target_department": 11,
+      "contacts": 4
+    },
+    {
+      "source_department": 40,
+      "target_department": 12,
+      "contacts": 1
+    },
+    {
+      "source_department": 40,
+      "target_department": 13,
+      "contacts": 7
+    },
+    {
+      "source_department": 40,
+      "target_department": 14,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 15,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 16,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 17,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 19,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 20,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 21,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 22,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 23,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 25,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 26,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 27,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 30,
+      "contacts": 1
+    },
+    {
+      "source_department": 40,
+      "target_department": 32,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 34,
+      "contacts": 3
+    },
+    {
+      "source_department": 40,
+      "target_department": 35,
+      "contacts": 5
+    },
+    {
+      "source_department": 40,
+      "target_department": 36,
+      "contacts": 22
+    },
+    {
+      "source_department": 40,
+      "target_department": 37,
+      "contacts": 10
+    },
+    {
+      "source_department": 40,
+      "target_department": 38,
+      "contacts": 2
+    },
+    {
+      "source_department": 40,
+      "target_department": 40,
+      "contacts": 10
+    },
+    {
+      "source_department": 41,
+      "target_department": 7,
+      "contacts": 1
+    },
+    {
+      "source_department": 41,
+      "target_department": 15,
+      "contacts": 1
+    }
+  ],
+  "note": "Edge = existence of at least one email, not email frequency. Reverse storage edges are excluded.",
+  "execution_engine": "Python standard library reference",
+  "query": {
+    "source": "0",
+    "max_hops": 3,
+    "result_vertices": 948,
+    "distances": {
+      "0": 0,
+      "1": 1,
+      "5": 1,
+      "6": 1,
+      "17": 1,
+      "18": 1,
+      "64": 1,
+      "73": 1,
+      "74": 1,
+      "88": 1,
+      "101": 1,
+      "103": 1,
+      "146": 1,
+      "148": 1,
+      "166": 1,
+      "177": 1,
+      "178": 1,
+      "215": 1,
+      "218": 1,
+      "221": 1,
+      "222": 1,
+      "223": 1,
+      "226": 1,
+      "238": 1,
+      "248": 1,
+      "250": 1,
+      "266": 1,
+      "268": 1,
+      "283": 1,
+      "297": 1,
+      "309": 1,
+      "313": 1,
+      "316": 1,
+      "368": 1,
+      "377": 1,
+      "380": 1,
+      "459": 1,
+      "498": 1,
+      "560": 1,
+      "581": 1,
+      "734": 1,
+      "2": 2,
+      "7": 2,
+      "11": 2,
+      "21": 2,
+      "24": 2,
+      "29": 2,
+      "34": 2,
+      "35": 2,
+      "41": 2,
+      "42": 2,
+      "47": 2,
+      "53": 2,
+      "55": 2,
+      "57": 2,
+      "58": 2,
+      "59": 2,
+      "63": 2,
+      "76": 2,
+      "82": 2,
+      "89": 2,
+      "96": 2,
+      "97": 2,
+      "99": 2,
+      "100": 2,
+      "105": 2,
+      "106": 2,
+      "115": 2,
+      "117": 2,
+      "120": 2,
+      "125": 2,
+      "128": 2,
+      "132": 2,
+      "133": 2,
+      "134": 2,
+      "135": 2,
+      "140": 2,
+      "141": 2,
+      "154": 2,
+      "157": 2,
+      "169": 2,
+      "170": 2,
+      "171": 2,
+      "183": 2,
+      "184": 2,
+      "189": 2,
+      "191": 2,
+      "192": 2,
+      "194": 2,
+      "195": 2,
+      "198": 2,
+      "201": 2,
+      "207": 2,
+      "209": 2,
+      "211": 2,
+      "230": 2,
+      "232": 2,
+      "235": 2,
+      "236": 2,
+      "237": 2,
+      "242": 2,
+      "243": 2,
+      "249": 2,
+      "252": 2,
+      "255": 2,
+      "261": 2,
+      "269": 2,
+      "271": 2,
+      "272": 2,
+      "279": 2,
+      "281": 2,
+      "284": 2,
+      "285": 2,
+      "286": 2,
+      "291": 2,
+      "302": 2,
+      "303": 2,
+      "305": 2,
+      "306": 2,
+      "308": 2,
+      "312": 2,
+      "318": 2,
+      "323": 2,
+      "325": 2,
+      "327": 2,
+      "333": 2,
+      "337": 2,
+      "346": 2,
+      "357": 2,
+      "362": 2,
+      "375": 2,
+      "379": 2,
+      "405": 2,
+      "408": 2,
+      "411": 2,
+      "417": 2,
+      "420": 2,
+      "423": 2,
+      "430": 2,
+      "437": 2,
+      "440": 2,
+      "445": 2,
+      "450": 2,
+      "455": 2,
+      "458": 2,
+      "462": 2,
+      "464": 2,
+      "466": 2,
+      "469": 2,
+      "481": 2,
+      "489": 2,
+      "492": 2,
+      "495": 2,
+      "496": 2,
+      "511": 2,
+      "516": 2,
+      "517": 2,
+      "527": 2,
+      "528": 2,
+      "557": 2,
+      "572": 2,
+      "611": 2,
+      "644": 2,
+      "669": 2,
+      "690": 2,
+      "716": 2,
+      "718": 2,
+      "726": 2,
+      "728": 2,
+      "730": 2,
+      "738": 2,
+      "763": 2,
+      "789": 2,
+      "807": 2,
+      "809": 2,
+      "815": 2,
+      "820": 2,
+      "828": 2,
+      "833": 2,
+      "840": 2,
+      "859": 2,
+      "868": 2,
+      "900": 2,
+      "902": 2,
+      "931": 2,
+      "980": 2,
+      "990": 2,
+      "3": 2,
+      "4": 2,
+      "54": 2,
+      "56": 2,
+      "79": 2,
+      "102": 2,
+      "126": 2,
+      "137": 2,
+      "139": 2,
+      "149": 2,
+      "168": 2,
+      "181": 2,
+      "193": 2,
+      "204": 2,
+      "206": 2,
+      "234": 2,
+      "275": 2,
+      "290": 2,
+      "296": 2,
+      "299": 2,
+      "349": 2,
+      "376": 2,
+      "389": 2,
+      "397": 2,
+      "412": 2,
+      "418": 2,
+      "426": 2,
+      "429": 2,
+      "438": 2,
+      "473": 2,
+      "486": 2,
+      "515": 2,
+      "520": 2,
+      "544": 2,
+      "549": 2,
+      "552": 2,
+      "562": 2,
+      "563": 2,
+      "571": 2,
+      "587": 2,
+      "665": 2,
+      "667": 2,
+      "685": 2,
+      "751": 2,
+      "826": 2,
+      "845": 2,
+      "880": 2,
+      "921": 2,
+      "949": 2,
+      "994": 2,
+      "1001": 2,
+      "23": 2,
+      "62": 2,
+      "83": 2,
+      "85": 2,
+      "86": 2,
+      "87": 2,
+      "107": 2,
+      "121": 2,
+      "142": 2,
+      "147": 2,
+      "153": 2,
+      "155": 2,
+      "160": 2,
+      "162": 2,
+      "163": 2,
+      "173": 2,
+      "180": 2,
+      "212": 2,
+      "219": 2,
+      "220": 2,
+      "224": 2,
+      "225": 2,
+      "228": 2,
+      "233": 2,
+      "253": 2,
+      "282": 2,
+      "295": 2,
+      "307": 2,
+      "310": 2,
+      "311": 2,
+      "314": 2,
+      "315": 2,
+      "317": 2,
+      "340": 2,
+      "341": 2,
+      "363": 2,
+      "366": 2,
+      "378": 2,
+      "386": 2,
+      "393": 2,
+      "404": 2,
+      "422": 2,
+      "424": 2,
+      "427": 2,
+      "431": 2,
+      "434": 2,
+      "441": 2,
+      "467": 2,
+      "474": 2,
+      "493": 2,
+      "494": 2,
+      "518": 2,
+      "532": 2,
+      "533": 2,
+      "546": 2,
+      "612": 2,
+      "615": 2,
+      "643": 2,
+      "654": 2,
+      "671": 2,
+      "696": 2,
+      "872": 2,
+      "932": 2,
+      "950": 2,
+      "104": 2,
+      "167": 2,
+      "182": 2,
+      "280": 2,
+      "301": 2,
+      "365": 2,
+      "419": 2,
+      "797": 2,
+      "852": 2,
+      "14": 2,
+      "51": 2,
+      "61": 2,
+      "65": 2,
+      "68": 2,
+      "80": 2,
+      "90": 2,
+      "91": 2,
+      "93": 2,
+      "94": 2,
+      "95": 2,
+      "113": 2,
+      "116": 2,
+      "124": 2,
+      "165": 2,
+      "172": 2,
+      "196": 2,
+      "197": 2,
+      "199": 2,
+      "216": 2,
+      "229": 2,
+      "244": 2,
+      "292": 2,
+      "300": 2,
+      "329": 2,
+      "354": 2,
+      "367": 2,
+      "395": 2,
+      "506": 2,
+      "523": 2,
+      "601": 2,
+      "640": 2,
+      "733": 2,
+      "771": 2,
+      "914": 2,
+      "918": 2,
+      "926": 2,
+      "937": 2,
+      "84": 2,
+      "259": 2,
+      "330": 2,
+      "331": 2,
+      "358": 2,
+      "485": 2,
+      "707": 2,
+      "756": 2,
+      "20": 2,
+      "67": 2,
+      "152": 2,
+      "187": 2,
+      "188": 2,
+      "227": 2,
+      "231": 2,
+      "254": 2,
+      "260": 2,
+      "400": 2,
+      "460": 2,
+      "468": 2,
+      "480": 2,
+      "482": 2,
+      "513": 2,
+      "537": 2,
+      "745": 2,
+      "764": 2,
+      "129": 2,
+      "210": 2,
+      "304": 2,
+      "369": 2,
+      "806": 2,
+      "810": 2,
+      "924": 2,
+      "98": 2,
+      "131": 2,
+      "353": 2,
+      "371": 2,
+      "768": 2,
+      "60": 2,
+      "150": 2,
+      "179": 2,
+      "320": 2,
+      "321": 2,
+      "352": 2,
+      "385": 2,
+      "390": 2,
+      "392": 2,
+      "394": 2,
+      "526": 2,
+      "582": 2,
+      "741": 2,
+      "52": 2,
+      "66": 2,
+      "81": 2,
+      "779": 2,
+      "262": 2,
+      "344": 2,
+      "401": 2,
+      "402": 2,
+      "12": 2,
+      "19": 2,
+      "28": 2,
+      "44": 2,
+      "69": 2,
+      "114": 2,
+      "127": 2,
+      "143": 2,
+      "156": 2,
+      "158": 2,
+      "159": 2,
+      "174": 2,
+      "214": 2,
+      "347": 2,
+      "351": 2,
+      "355": 2,
+      "373": 2,
+      "399": 2,
+      "446": 2,
+      "529": 2,
+      "536": 2,
+      "559": 2,
+      "573": 2,
+      "576": 2,
+      "641": 2,
+      "664": 2,
+      "666": 2,
+      "742": 2,
+      "786": 2,
+      "799": 2,
+      "818": 2,
+      "856": 2,
+      "857": 2,
+      "882": 2,
+      "1000": 2,
+      "176": 2,
+      "200": 2,
+      "381": 2,
+      "409": 2,
+      "479": 2,
+      "629": 2,
+      "656": 2,
+      "342": 2,
+      "345": 2,
+      "350": 2,
+      "413": 2,
+      "483": 2,
+      "539": 2,
+      "575": 2,
+      "681": 2,
+      "541": 2,
+      "589": 2,
+      "650": 2,
+      "717": 2,
+      "747": 2,
+      "812": 2,
+      "36": 2,
+      "288": 2,
+      "16": 2,
+      "256": 2,
+      "403": 2,
+      "647": 2,
+      "543": 2,
+      "607": 2,
+      "911": 2,
+      "624": 2,
+      "758": 2,
+      "186": 2,
+      "443": 2,
+      "892": 2,
+      "92": 2,
+      "239": 2,
+      "241": 2,
+      "457": 2,
+      "499": 2,
+      "525": 2,
+      "602": 2,
+      "622": 2,
+      "700": 2,
+      "930": 2,
+      "963": 2,
+      "372": 2,
+      "9": 2,
+      "213": 2,
+      "264": 2,
+      "265": 2,
+      "267": 2,
+      "324": 2,
+      "407": 2,
+      "500": 2,
+      "555": 2,
+      "565": 2,
+      "608": 2,
+      "720": 2,
+      "754": 2,
+      "804": 2,
+      "421": 2,
+      "934": 2,
+      "46": 2,
+      "263": 2,
+      "356": 2,
+      "388": 2,
+      "453": 2,
+      "548": 2,
+      "577": 2,
+      "594": 2,
+      "693": 2,
+      "752": 2,
+      "49": 2,
+      "905": 2,
+      "623": 2,
+      "465": 2,
+      "112": 2,
+      "387": 2,
+      "841": 2,
+      "896": 2,
+      "122": 2,
+      "130": 2,
+      "203": 2,
+      "257": 2,
+      "277": 2,
+      "278": 2,
+      "294": 2,
+      "382": 2,
+      "383": 2,
+      "384": 2,
+      "391": 2,
+      "396": 2,
+      "398": 2,
+      "490": 2,
+      "491": 2,
+      "593": 2,
+      "659": 2,
+      "748": 2,
+      "776": 2,
+      "782": 2,
+      "839": 2,
+      "851": 2,
+      "907": 2,
+      "959": 2,
+      "960": 2,
+      "961": 2,
+      "680": 2,
+      "25": 2,
+      "190": 2,
+      "616": 2,
+      "661": 2,
+      "8": 2,
+      "43": 2,
+      "205": 2,
+      "246": 2,
+      "247": 2,
+      "293": 2,
+      "332": 2,
+      "359": 2,
+      "360": 2,
+      "406": 2,
+      "447": 2,
+      "452": 2,
+      "487": 2,
+      "488": 2,
+      "501": 2,
+      "503": 2,
+      "538": 2,
+      "569": 2,
+      "710": 2,
+      "765": 2,
+      "777": 2,
+      "922": 2,
+      "956": 2,
+      "967": 2,
+      "27": 2,
+      "39": 2,
+      "40": 2,
+      "48": 2,
+      "75": 2,
+      "276": 2,
+      "328": 2,
+      "336": 2,
+      "361": 2,
+      "775": 2,
+      "913": 2,
+      "1002": 2,
+      "77": 2,
+      "78": 2,
+      "497": 2,
+      "531": 2,
+      "13": 3,
+      "138": 3,
+      "208": 3,
+      "273": 3,
+      "586": 3,
+      "698": 3,
+      "803": 3,
+      "832": 3,
+      "865": 3,
+      "886": 3,
+      "899": 3,
+      "971": 3,
+      "161": 3,
+      "374": 3,
+      "451": 3,
+      "502": 3,
+      "504": 3,
+      "510": 3,
+      "566": 3,
+      "570": 3,
+      "672": 3,
+      "823": 3,
+      "10": 3,
+      "22": 3,
+      "240": 3,
+      "270": 3,
+      "530": 3,
+      "621": 3,
+      "699": 3,
+      "72": 3,
+      "118": 3,
+      "145": 3,
+      "274": 3,
+      "287": 3,
+      "326": 3,
+      "364": 3,
+      "550": 3,
+      "551": 3,
+      "642": 3,
+      "686": 3,
+      "695": 3,
+      "715": 3,
+      "787": 3,
+      "966": 3,
+      "26": 3,
+      "30": 3,
+      "31": 3,
+      "32": 3,
+      "33": 3,
+      "37": 3,
+      "38": 3,
+      "151": 3,
+      "545": 3,
+      "588": 3,
+      "590": 3,
+      "609": 3,
+      "953": 3,
+      "964": 3,
+      "988": 3,
+      "997": 3,
+      "338": 3,
+      "655": 3,
+      "878": 3,
+      "123": 3,
+      "136": 3,
+      "202": 3,
+      "801": 3,
+      "908": 3,
+      "917": 3,
+      "245": 3,
+      "343": 3,
+      "251": 3,
+      "339": 3,
+      "547": 3,
+      "847": 3,
+      "925": 3,
+      "1004": 3,
+      "604": 3,
+      "610": 3,
+      "619": 3,
+      "683": 3,
+      "849": 3,
+      "175": 3,
+      "597": 3,
+      "814": 3,
+      "164": 3,
+      "625": 3,
+      "854": 3,
+      "119": 3,
+      "444": 3,
+      "50": 3,
+      "410": 3,
+      "454": 3,
+      "508": 3,
+      "509": 3,
+      "540": 3,
+      "567": 3,
+      "568": 3,
+      "708": 3,
+      "739": 3,
+      "740": 3,
+      "767": 3,
+      "783": 3,
+      "853": 3,
+      "919": 3,
+      "933": 3,
+      "370": 3,
+      "439": 3,
+      "442": 3,
+      "470": 3,
+      "591": 3,
+      "725": 3,
+      "816": 3,
+      "842": 3,
+      "866": 3,
+      "867": 3,
+      "881": 3,
+      "185": 3,
+      "335": 3,
+      "618": 3,
+      "662": 3,
+      "687": 3,
+      "935": 3,
+      "298": 3,
+      "885": 3,
+      "436": 3,
+      "753": 3,
+      "860": 3,
+      "883": 3,
+      "978": 3,
+      "987": 3,
+      "15": 3,
+      "940": 3,
+      "955": 3,
+      "974": 3,
+      "217": 3,
+      "258": 3,
+      "599": 3,
+      "600": 3,
+      "521": 3,
+      "535": 3,
+      "553": 3,
+      "554": 3,
+      "598": 3,
+      "766": 3,
+      "45": 3,
+      "322": 3,
+      "334": 3,
+      "428": 3,
+      "448": 3,
+      "461": 3,
+      "592": 3,
+      "617": 3,
+      "735": 3,
+      "819": 3,
+      "929": 3,
+      "674": 3,
+      "729": 3,
+      "951": 3,
+      "957": 3,
+      "954": 3,
+      "668": 3,
+      "719": 3,
+      "638": 3,
+      "471": 3,
+      "108": 3,
+      "478": 3,
+      "705": 3,
+      "714": 3,
+      "822": 3,
+      "909": 3,
+      "627": 3,
+      "678": 3,
+      "877": 3,
+      "968": 3,
+      "969": 3,
+      "663": 3,
+      "679": 3,
+      "348": 3,
+      "645": 3,
+      "682": 3,
+      "824": 3,
+      "903": 3,
+      "71": 3,
+      "319": 3,
+      "631": 3,
+      "637": 3,
+      "639": 3,
+      "977": 3,
+      "636": 3,
+      "646": 3,
+      "928": 3,
+      "898": 3,
+      "484": 3,
+      "556": 3,
+      "939": 3,
+      "927": 3,
+      "507": 3,
+      "613": 3,
+      "505": 3,
+      "472": 3,
+      "712": 3,
+      "986": 3,
+      "579": 3,
+      "657": 3,
+      "737": 3,
+      "584": 3,
+      "651": 3,
+      "749": 3,
+      "425": 3,
+      "774": 3,
+      "542": 3,
+      "630": 3,
+      "723": 3,
+      "825": 3,
+      "945": 3,
+      "962": 3,
+      "416": 3,
+      "894": 3,
+      "736": 3,
+      "895": 3,
+      "976": 3,
+      "981": 3,
+      "983": 3,
+      "984": 3,
+      "110": 3,
+      "111": 3,
+      "475": 3,
+      "476": 3,
+      "477": 3,
+      "514": 3,
+      "889": 3,
+      "628": 3,
+      "456": 3,
+      "796": 3,
+      "891": 3,
+      "993": 3,
+      "784": 3,
+      "864": 3,
+      "795": 3,
+      "435": 3,
+      "970": 3,
+      "848": 3,
+      "534": 3,
+      "813": 3,
+      "463": 3,
+      "561": 3,
+      "701": 3,
+      "727": 3,
+      "649": 3,
+      "893": 3,
+      "912": 3,
+      "144": 3,
+      "606": 3,
+      "673": 3,
+      "743": 3,
+      "762": 3,
+      "936": 3,
+      "938": 3,
+      "835": 3,
+      "519": 3,
+      "991": 3,
+      "757": 3,
+      "811": 3,
+      "869": 3,
+      "947": 3,
+      "620": 3,
+      "694": 3,
+      "706": 3,
+      "855": 3,
+      "632": 3,
+      "985": 3,
+      "585": 3,
+      "884": 3,
+      "888": 3,
+      "817": 3,
+      "778": 3,
+      "800": 3,
+      "522": 3,
+      "785": 3,
+      "70": 3,
+      "769": 3,
+      "433": 3,
+      "415": 3,
+      "626": 3,
+      "702": 3,
+      "704": 3,
+      "834": 3,
+      "837": 3,
+      "432": 3,
+      "759": 3,
+      "792": 3,
+      "890": 3,
+      "512": 3,
+      "676": 3,
+      "724": 3,
+      "821": 3,
+      "906": 3,
+      "289": 3,
+      "109": 3,
+      "596": 3,
+      "761": 3,
+      "709": 3,
+      "677": 3,
+      "760": 3,
+      "850": 3,
+      "791": 3,
+      "574": 3,
+      "652": 3,
+      "605": 3,
+      "870": 3,
+      "874": 3,
+      "910": 3,
+      "998": 3,
+      "989": 3,
+      "844": 3,
+      "721": 3,
+      "827": 3,
+      "829": 3,
+      "836": 3,
+      "923": 3,
+      "558": 3,
+      "780": 3,
+      "805": 3,
+      "614": 3,
+      "887": 3,
+      "692": 3,
+      "871": 3,
+      "781": 3,
+      "770": 3,
+      "697": 3,
+      "904": 3,
+      "595": 3,
+      "952": 3,
+      "873": 3,
+      "996": 3,
+      "722": 3,
+      "713": 3,
+      "958": 3,
+      "564": 3,
+      "946": 3,
+      "948": 3,
+      "861": 3,
+      "635": 3,
+      "688": 3,
+      "689": 3,
+      "414": 3,
+      "897": 3,
+      "578": 3,
+      "793": 3,
+      "830": 3,
+      "862": 3,
+      "972": 3
+    },
+    "target": "4",
+    "path_within_limit": [
+      "0",
+      "6",
+      "4"
+    ]
+  }
+}

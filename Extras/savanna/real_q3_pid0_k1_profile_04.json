@@ -1,0 +1,85 @@
+{
+  "version": {
+    "edition": "enterprise",
+    "api": "v2",
+    "schema": 7
+  },
+  "error": false,
+  "message": "",
+  "results": [
+    {
+      "distances": {
+        "226": 1,
+        "73": 1,
+        "309": 1,
+        "218": 1,
+        "498": 1,
+        "18": 1,
+        "222": 1,
+        "297": 1,
+        "459": 1,
+        "266": 1,
+        "248": 1,
+        "1": 1,
+        "238": 1,
+        "178": 1,
+        "734": 1,
+        "377": 1,
+        "380": 1,
+        "6": 1,
+        "88": 1,
+        "103": 1,
+        "177": 1,
+        "368": 1,
+        "101": 1,
+        "221": 1,
+        "146": 1,
+        "581": 1,
+        "5": 1,
+        "166": 1,
+        "148": 1,
+        "560": 1,
+        "283": 1,
+        "268": 1,
+        "223": 1,
+        "313": 1,
+        "74": 1,
+        "64": 1,
+        "0": 0,
+        "17": 1,
+        "250": 1,
+        "215": 1,
+        "316": 1
+      }
+    }
+  ],
+  "profile": {
+    "queryName": "",
+    "requestId": "16777258.RESTPP_1_1.1797327561583.N",
+    "serverId": "GPE_1_1",
+    "overall": {
+      "executionCount": 1,
+      "time": {
+        "startTime": "2026-12-15 09:39:21.583 UTC",
+        "endTime": "2026-12-15 09:39:21.585 UTC",
+        "totalTimeMs": 2,
+        "scheduling": {
+          "schedulingTimeMs": 0,
+          "schedulingTimePercentage": 0
+        },
+        "execution": {
+          "executionTimeMs": 2,
+          "executionTimePercentage": 100
+        }
+      },
+      "memory": {
+        "GPE_1_1": {
+          "vertexAccumulator": {
+            "totalPeakMB": 0,
+            "totalFinalMB": 0
+          }
+        }
+      }
+    }
+  }
+}
